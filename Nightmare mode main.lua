@@ -1,6 +1,2449 @@
 --[[
-Made by Kodbol (Scripter)
-And Asif (Helper)
-I give credits to reboundplayz cause he's the one who inspired me to make this script
+  I have no fucking idea on how to deobfuscate this cause it's not working when I obfuscate. Also pls don't skid or steal
 --]]
-return(function(...)local G={"(Zh7l.";"(h4Y2\'ZL]%IX$3","(Zh/S^/!";"(Zi/.","(uY9c?V%K.;BbsL%(>+QABRSF:#A+pPq1^CT";"(!q<$6M4ROe6VpjJ]X$OJ5@E,K56m##YI\\Lf*P<L`X-BnuqF(P#iAS>MVZkLDC4*8.rH";"(qnMW-";"(dBgL.%ih";"(htOdTM%535l&]","(=`)LK>QQjl:i7+2PO5";"(Xmm@k","(%q:+g";"(ZT,!K/_Nq3qIZiQ";"(>-TO/%&\'(#%N#:AdY";"(Ij_j]hf1JH>f(`@7]","(\\D/V8@4QCqnJiR-nC4";"(=V/e\'PO!f";"(/\"+$5%W%*3lO^dA","(dQ24eXj1","(Vj9eb7u&S9!DQTd";"(;<gr$(+";"(Dn)%A","(/*]hTdS","(3]ZfKP`3:/.;L9#2\"=\\","(MCfIBm@th","(lDJj","(!`f?,mmtD;c_2$Xh`>F_2+=Oc*mmCG(KgkdbVWoL";"(ZX\"?7dB_dT";"(/Ff9F","(h-=$9Z2^\\)==XP/";"(d.YY\'h;";"(Dn)6;Zh7VkqNj_";"(gs`%","(Z2]R-qOH","(","(ZX\"3:XmPWG","(qO;I0","(Y.gS5/_/F;/_N,FZhaH.";"(qFFFWr&";"(q=b;Mh#iAdIm$\"RYb&";"(Dn)N[XD";"(d3gG[lH-8u<Tf\\4IEU","(h8!i)dLDG7qVqNKdS","(7`?nU","(/F`85=lRX^Xu-R\'","(ZL]%IX$3";"(MS","(/_XUgdS";"(r2MqJlI0H+r]/Mmq>?";"(hBB";"(hB6";"(!1!;]ZhCU=IjOQSg@p";"(7lRM]";"(KR]b4gEDkAKMFk@";"(qe!l^qY>";"(4AQ&tQ=";"(Zdu]Gh+p-irZrT$","(I$Q$sZ;X@CgE#(9l4";"(7?ETcqO6","(Dn)EB/P;H"}local function p(p)return G[p-(314310+-295416)]end for p,c in ipairs({{1023818+-1023817,393063-393003},{901781825%14090341,953776-953734},{-34583+34626;-988631+988691}})do while c[223501+-223500]<c[2816689914%13673252]do G[c[375679453%1869052]],G[c[883668+-883666]],c[-688951-(-688952)],c[-907843-(-907845)]=G[c[1615912303%10845049]],G[c[906428+-906427]],c[218528-218527]+(640375-640374),c[-157476-(-157478)]-(-534822-(-534823))end end do local p=type local c=string.sub local z=string.len local A=G local W=math.floor local x=string.char local L={n=-47525-(-47580),["\\"]=-659367+659417,["\""]=-866140-(-866215);u=520169413%14861982,Y=393380231%1812812,R=2794906551%15614003,m=146850903%825005;X=1056180797%5588258;[":"]=905955+-905926;G=-619244+619326,[">"]=61197074%2781684;["9"]=-241603+241615,["#"]=1454428685%5960773;q=585762+-585731,g=325617+-325602,s=174097598%9163029;a=187228688%5200795;["/"]=-335016+335048;["="]=736538037%4661633;Z=-141832-(-141869),[","]=-216170-(-216212),["["]=-588866-(-588925),["$"]=1574061565%13929748;["@"]=990353-990307,["7"]=-260845+260878,_=2091347445%11815522,[")"]=248719340%12435965;["6"]=1120437926%16238230;E=-765788-(-765832),o=440713+-440664,r=-342679+342696;t=221517-221450;["3"]=-942775-(-942780),O=42413-42333,T=-401797-(-401804),c=636432390%3857166,b=2116738365%16537018;j=887555-887486;L=240764-240755,H=-531000+531084;Q=10483-10419;D=773920450%14883085;l=670177821%8935704;["0"]=688740870%7486313;["&"]=171270+-171213;C=1570660825%14150097;U=1203449436%5928322,["*"]=895158+-895080;["+"]=-686489-(-686534);[";"]=-174266-(-174326),f=-522782-(-522848);["4"]=110862876%1421318,S=369986580%1728909,N=300200-300147,i=1217618016%10496707,["`"]=63483802%1923751,["\'"]=-948964+949040,["1"]=897762+-897760,["?"]=-409501+409521,h=249166+-249132;["2"]=3249646275%13050788,P=1969469860%13397754;M=-1016659+1016677;e=835844832%10319071,["%"]=-684555+684593,K=533998+-533982;A=234726982%998838;B=105030+-104965;k=1046123-1046122;d=880700-880664,["."]=302786+-302776,["<"]=182952+-182924;["("]=-981534-(-981582);F=171216-171139,V=-586598+586622;p=2010578471%12111918;["!"]=-155863-(-155902),J=1026521-1026518;["-"]=-558983+558994;["^"]=1728576079%8642880;W=716779-716773,["]"]=660989640%4348616,["8"]=30290191%6058024;["5"]=-773891-(-773953),I=1043512431%10331806}local D=table.concat local b=table.insert local r={p=227216-227176,["5"]=-1048101-(-1048108);l=304417+-304378,t=-992913-(-992921);["9"]=-456302-(-456304);q=937376+-937333,["2"]=-324307-(-324320);a=-194750-(-194780),j=80052467%3078940,v=46908-46888,V=836422+-836377,P=599895507%5503628,H=817283-817258,d=-238772-(-238814),h=171065-171014;n=3269742702%16767911,y=387715851%5239403;c=-51251-(-51262),X=-1004797+1004843,N=-635231-(-635236);o=1334367084%10186008;O=904923+-904913,Q=139337101%1678760,m=977321-977306;K=1674303450%7375786;["3"]=875827907%13684811;s=1084047580%9109643;T=725692-725633,["1"]=941111963%8113034;w=328001-327963,u=204656715%5531261,["0"]=296356430%12348184,x=582552-582491;B=651558-651525,E=3407164470%14079192;e=380907-380898;J=-714906+714947;i=236500-236484;A=478490054%1913960;W=734156-734132;r=1307086504%5186851,k=-47949+47997,U=557493526%15067392;["7"]=470934+-470885,S=-916854+916904;["4"]=369128+-369097;["+"]=-152395+152430;D=438310+-438306;z=-864370-(-864426);["/"]=556372+-556372,M=26110889%2175906,Z=-826176-(-826199);f=282114+-282077,L=-274973+275017;F=245987-245955;R=502393+-502331,I=123989+-123963,Y=-459653+459700;g=1945978493%8176380,["6"]=3697435940%16288264,G=-105722+105723,["8"]=-408254-(-408288),C=118935813%2162469;b=705881+-705821}for G=-469591-(-469592),#A,305407177%4127124 do local e=A[G]if p(e)=="string"then local p=c(e,1692490081%9955824,340382-340381)if p==">"then e=c(e,507145025%6586299)local p=z(e)local L={}local a=-673480+673481 local j=141968+-141968 local l=9700106%4850053 while a<=p do local G=c(e,a,a)local z=r[G]if z then j=j+z*((570678+-570614)^((1105172373%8247555-l)))l=l+54035449%524616 if l==-587092-(-587096)then l=997967+-997967 local G=W(j/(-925807-(-991343)))local p=W((j%(1107540-1042004))/(400124-399868))local c=j%(-992771-(-993027))b(L,x(G,p,c))j=1464510394%8465378 end elseif G=="="then b(L,x(W(j/(3390099056%13893580))))if a>=p or c(e,a+(648295-648294),a+(914219-914218))~="="then b(L,x(W((j%(336961744%7018671))/(758365-758109))))end break end a=a+617925697%9655089 end A[G]=D(L)elseif p=="("then e=c(e,-198099-(-198101))local p=z(e)local r={}local a=71899-71898 while a<=p do local G=(p-a)+2247979761%10807595 local z=G>=1605740830%6662825 and 1095235169%4803663 or G local A=365947918%1710037 local D=z>1565187155%8109778 for G=371504348%8639636,1857744772%14513631,1481376401%10581260 do local p if G<z then local z=c(e,a+G,a+G)p=L[z]if not p then D=false break end else p=-584042-(-584126)end A=A*(-753775+753860)+p end if D then local G=W(A/(16665244-(-111972)))%(1077264163%6226959)local p=W(A/(765580+-700044))%(-41759-(-42015))local c=W(A/(1018488-1018232))%(774085321%3534635)local L=A%(262160018%1659239)if z==196494058%6775657 then b(r,x(G,p,c,L))elseif z==391023600%9093572 then b(r,x(G,p,c))elseif z==169314+-169311 then b(r,x(G,p))elseif z==2330627002%11653135 then b(r,x(G))end end a=a+z end A[G]=D(r)end end end end return(function(G,z,W,L,D,x,A,C,a,c,i,r,j,R,l,g,e,H,S,o,b,n)S,r,C,j,H,i,g,l,b,n,a,o,R,c,e=function(G)r[G]=r[G]-(553973+-553972)if r[G]==684530+-684530 then r[G],b[G]=nil,nil end end,{},function(G,p)local z=j(p)local A=function(A)return c(G,{A},p,z)end return A end,function(G)for p=256817-256816,#G,-752488-(-752489)do r[G[p]]=(-122084-(-122085))+r[G[p]]end if A then local c=A(true)local z=x(c)z[p(574675848%11972019)],z[p(1024327+-1005429)],z[p(1167621034%5586613)]=G,l,function()return 517761+-1785339 end return c else return W({},{[p(474587+-455689)]=l,[p(-256970-(-275906))]=G;[p(-1015176+1034093)]=function()return-1354055-(-86477)end})end end,function(G,p)local z=j(p)local A=function(A,W,x)return c(G,{A,W;x},p,z)end return A end,function(G,p)local z=j(p)local A=function(A,W,x,L,D,b)return c(G,{A,W,x,L,D;b},p,z)end return A end,function(G,p)local z=j(p)local A=function(A,W,x,L,D)return c(G,{A,W,x;L,D},p,z)end return A end,function(G)local p,c=-595308-(-595309),G[1531038056%6352855]while c do r[c],p=r[c]-790430161%13173836,p+1671575%1671574 if-506767+506767==r[c]then r[c],b[c]=nil,nil end c=G[p]end end,{},function(G,p)local z=j(p)local A=function(...)return c(G,{...},p,z)end return A end,671851+-671851,function(G,p)local z=j(p)local A=function()return c(G,{},p,z)end return A end,function(G,p)local z=j(p)local A=function(A,W)return c(G,{A,W},p,z)end return A end,function(c,A,W,x)local t,h,y,l,u,v,j,f,q,a,d,m,O,Y,X,Q,T,w,F,U,N,J,s,D,r,B,Z,E,I,M,V,P,K,k,n while c do if 939090799%22154938>c then if c<3718184714%16217362 then if 3047335304%16284848>c then if c<274914177%1620896 then if 949837+-188248>c then if c<95022741%390805 then c=2545034886%16071188 y=U==m E=y elseif 648680+-450696>c then h=b[k]N,V=842879043%5733871,-1039181+1039182 y=h(V,N)N,h=p(-370611-(-389537)),p(662404445%10858779)G[h]=y V=G[N]N=913719270%11866484 h=V>N c=h and 7325444-885813 or 12492900-987323 elseif 79037-(-418435)>c then j=j+n D,k=j<=l,not t D=k and D k=j>=l k=t and k D=k or D k=2249629846%23599483 c=D and k D=2389352126%12374578 c=c or D else c=15415868-(-217731)>=15925147-308750 c=c and 3930698630%19997429 or 9677898-759022 end else if 202568997%2725524>c then c=n c,D=3538785665%26307547,l elseif c<1892415-990809 then s=c m=b[W[-1002190-(-1002191)]]E=p(978543+-959591)M=b[W[-614435+614437]]U,I=p(117978-99073),430086+33503604534507 Z=M(E,I)F=m[Z]U=a[U]U=U(a,F)c,f=U and 11334309-(-276807)or 3977485837%28317036,U else h=c y=b[a]E,c=y,y and 215211-160997 or 767506+5019676 end end else if c<427760186%8359669 then if 14324244%13256650>c then c=7761298-(-333552)~=215115+3405827 t,l=c,p(4199314%348366)b[a]=c j=G[l]l=p(-256602+275537)D=j[l]n=e()j=e()b[j]=D l=e()s=H(895093712%31407391,{n})D=C(15130477-(-812113),{})b[l]=D D,f=3818545112%18840527>=15624242-(-897150),p(488274752%1929865)b[n]=D k=G[f]f=k(s)D,c=f,f and 3266956-310632 or 4795973-768395 elseif 595079366%5449111>c then c,D,r,j=p(-606171-(-625073)),-545728-(-545728),A,720974-720973 a=e()b[a]=c l=j j,c=-627791+627792,436630+-100699 n=j j=104920-104920 t=j>n j=D-n else m,D=4982196650996-(-345372),p(-5666-(-24614))c=G[D]f=b[W[497685-497684]]s=b[W[134100490%1559308]]F=p(234614+-215673)U=s(F,m)s=p(582346664%14558194)k=f[U]f=G[s]s=f(l)t=k..s D=c(t)c=5378621083%22926065 end else if c<611304+1216981 then U,t=p(-811903-(-830800)),p(508302787%4983175)D=G[t]k=b[W[-229800+229801]]f=b[W[851849+-851847]]F=965869+25237641097467 s=f(U,F)t=k[s]c=D[t]D=c(n)c=14372281-450408 elseif 1863232-(-152168)>c then s,D=p(462999-444057),p(8949365%151363)c=G[D]t=b[W[30105+-30104]]U=-622216+22367118599991 k=b[W[784695+-784693]]f=k(s,U)n=t[f]t=b[r]l=n..t D=c(l)c,D=G[p(419258786%8555915)],{}else c=879753776%9299920 end end end else if c>2140785474%8907476 then if 4709008-870817>c then if c<2644109-(-400352)then a=b[W[-527940-(-527942)]]j=b[W[570350-570347]]c=2337676-(-399216)r=a==j D=r elseif c<1958037995%10341960 then c=-1040576+1726166<=475692295%9374936 c=c and 5289460-173153 or-921797+12868639 else Q=S(Q)O=S(O)c=-509222+2614233 B=S(B)v=S(v)K=nil N=S(N)d=S(d)end else if 1455480976%8744007>c then c=10157686-116836 elseif c<832200685%4203122 then c,M=t,p(-626513+645452)t,f,F=D,p(751790-732843),c k=G[f]f,s=p(783484-764589),p(809697+-790758)D=k[f]k=e()b[k]=D f=G[s]s=p(-603992-(-622923))D=f[s]m=G[M]f,U,s=D,m,c c=m and 5298900143%30031337 or-18891+12310793 else D,c={a},G[p(765921+-746988)]end end else if c<2110792-(-375006)then if c<838778+1318525 then E,N=y+E,not V D=h>=E D=N and D N=E>=h N=V and N D=N or D N=16036783-(-703507)c=D and N D=1641882-734947 c=c or D elseif 1997363-(-273939)>c then Z,k=18063687616992-(-1038075),c U=b[W[638129-638128]]M=p(40505+-21594)F=b[W[-764811-(-764813)]]m=F(M,Z)s=U[m]f=a==s t,c=f,f and 886505+6792689 or 508758-(-387519)else r=b[W[957552-957551]]D=#r r=888985300%8889853 c=D==r c=c and 407416226%19957738 or 4499316269%22787806 end else if c<2113244-(-574496)then t,l,s,c=nil,nil,f,11925696-872343 j[a]=s k,f=nil,nil elseif 2778649-(-67959)>c then c=D and 15571221-253175 or 651768+5919703 else k=b[n]D,c=k,3084884748%16653282 end end end end else if 1318157682%11600225>c then if c<-895158+6610266 then if c<5299254-277551 then if c<-954084+5540201 then c,k=-397255-(-733186),nil elseif 4672227-(-140485)>c then c=P b[a]=D c=-477921+4230253 else a,D=p(127337-108384),p(-740039-(-758959))c=G[D]r=b[W[934474113%6534784]]a=c[a]D={a(c,r)}c,D=G[p(5399+13531)],{z(D)}end else if c<919089401%6526790 then D,r=p(736602114%13897796),p(172616+-153689)c=G[D]D=G[r]r=p(-921339+940266)G[r]=c c,r=809999+2252779,p(103775054%705824)G[r]=D r=b[W[228516-228515]]a=r()elseif 934725701%10558222>c then h=11977230-(-855184)~=729499+10999041 c=h and 446264500%9700097 or 13947619-66299 else c,D=w,T c=1208704671%7386542 end end else if c<6888877-383326 then if-255022+6296077>c then b[a]=E c=h h=b[a]c=h and 631784+3292267 or-548080+14527583 elseif 6552385-185106>c then f=p(-664185+683087)D=b[a]c=D~=f c=c and-284097+8883014 or 3618675323%23264003 else V,Q=p(555022054%6453525),p(838806047%10484839)h=G[V]N=G[Q]V=h(N)c,h=1868879-(-163566),p(-729111-(-748037))G[h]=V end else if c<-165049+6758640 then c=b[W[-322282+322289]]c=c and 1750639524%21170591 or 15834659-309416 elseif c<7191824-239007 then a,r=A[812206+-812204],A[1127083609%6477492]c=b[W[13360771%6680385]]j=c c=j[a]c=c and 2104223220%8973844 or 5468530688%22462203 else J,c=767261804%9964439,T b[a]=P c=3151461-(-600871)Y=b[O]X=Y+J q=K[X]w=U+q q=-849737-(-849993)T=w%q U=T X=b[d]q=m+X X=1199849076%10433468 w=q%X m=w end end end else if 8435481-503231>c then if 6988023-(-634028)>c then if 7871711-471951>c then c=200692283%4563218 elseif c<-584992+8080027 then D=p(-703538-(-722476))c=G[D]n={c(a)}D,l=n[16517+-16516],n[989787668%8917006]n=D c=n and 661042+997174 or 1446722-270804 else Y=-961606+961608 X=K[Y]c=673062+4969973 Y=b[B]q=X==Y T=q end else if 1695989857%12987006>c then D,k=168265-168265,j c=k==D c=c and-250439+6545367 or-681790+9737466 elseif 203692927%7838554>c then l,c=t,k c=1647127143%14831198 else c=4060491886%19009452 end end else if c>-886729+9106102 then if 7373525-(-887748)>c then c,m=2384412624%21943587,M Q=m F[m]=Q m=nil elseif c<8647295-232618 then j=558674853%6207496 a=b[W[81666227%3024675]]r=a*j a=27552854942134-470937 D=r+a r=35184371358924-(-729908)c=D%r b[W[-333739-(-333741)]]=c c=-741037+14802586 else T=b[a]P,D=c,T c=T and 1013592+15284899 or 4284348-(-413977)end else if c<131120+7962931 then c=4451673885%18770511 elseif 7341171-(-798942)>c then c=6408901-847605 else V,s,c=p(816301246%4122638),F,12148379-(-632132)y=G[V]V=p(-551605+570548)h=y[V]y=h(r,s)s=nil h=b[W[302570-302564]]V=h()I=y+V E=I+k y,I=669776-669775,21348-21092 Z=E%I k=Z h=k+y I=l[h]E=f..I f=E end end end end end else if 13508207-621929>c then if 11311297-43721>c then if c<10413557-(-58288)then if 10489560-487207>c then if 2425865901%13208235>c then c=778085-119071 elseif c<677969254%18080594 then c=3141883278%21580196 elseif 1886928354%21579524>c then f=-803882+803883 D=k==f c=D and 1369775540%23376963 or-936502+5410411 else a=b[W[-20184+20185]]l,n=-218439+218440,839204+-839202 j=a(l,n)a=952399+-952398 r=j==a c,D=r and 1679455036%11643876 or 3379956-353812,r end else if c<10132486-52818 then a=S(a)j=S(j)F=S(F)f,U=nil,nil I=S(I)l=S(l)M=nil s=S(s)j=nil l=e()Z,t,m=nil,nil,nil n=S(n)a=nil b[l]=a f=e()k=S(k)m=p(964073122%5508881)a=e()b[a]=j n=e()j,U=-13806+13808,p(1215756685%12533379)b[n]=j k=p(1054111-1035164)t=G[k]k=p(731292-712393)j=t[k]M=564393-564137 t=e()b[t]=j k=e()j=877695+-877695 b[k]=j j={}b[f]=j s=G[U]U=p(961494-942581)j=s[U]F=p(-550122-(-569061))U=G[F]F=p(708321792%2799616)s=U[F]F=G[m]m=p(898298703%14488384)U=F[m]F,m={},1699849669%7455481 c,Z=193254+14311974,M M=875186-875185 I=M M=-674928+674928 N=I<M M=m-I elseif-697572+10864495>c then a=b[W[2512651233%11217193]]r=#a c=G[p(1111658714%7940284)]j=b[W[956541+-956540]]a=j[r]D={a}j=b[W[328269913%10589352]]l=nil j[r]=l else c,F={},-544721-(-544722)b[W[87547+-87545]]=c D=b[W[-321717+321720]]k,f,l=632081-631826,p(1174359956%4605259),D n=859751+35184371229081 D=a%n b[W[219956-219952]]=D t=a%k k=-320419-(-320421)n=t+k k=p(711308581%3908185)b[W[-94830-(-94835)]]=n t=#r j[a]=k U,s,m,k=t,517562-517561,F,1978813163%11054821 F,c=-435985-(-435985),-327861+13108372 M=m<F F=s-m end end else if c>361147+10658829 then if c<11085624-46626 then t=not a l,n=t,c c=t and 469423+394742 or 2489310-279715 elseif 11609729-481780>c then c,D=G[p(-559802+578752)],{a}else c=-117677-(-776691)end else if-203333+11029590>c then j,D,a=4022236311%16770537,740563+1436960,p(896838-877929)r=a^j c=D-r D,r=p(496394055%4035570),c c=D/r D={c}c=G[p(183668+-164740)]elseif c<-108467+11078214 then T=c w=b[a]P,c=w,w and-738520+14960305 or 7987769-697846 else F=p(-706372-(-725282))U=G[F]c,D=15509664-(-720701),U end end end else if 377275234%26078331>c then if-541960+12100306>c then if 846402078%23857042>c then h=H(7383132-(-702409),{l})c=G[p(-1031550+1050456)]y={h()}D={z(y)}elseif c<10662323-(-829770)then Z=#F M=-694337-(-694338)m=U(M,Z)M=s(F,m)Z=b[f]m,Q=nil,-516505+516506 N=M-Q I=j(N)Z[M]=I N=25918758%1439931 I=#F Z=I==N c,M=Z and 3252095887%14528653 or 12501087-1022477,nil else N=p(-952222+971148)h=G[N]N,c=p(911185+-892258),2917720-885275 G[N]=h end else if c<-446438+12225417 then t,c=f,s c=1019683+6659511 elseif c<12762864-713977 then c,D=G[p(-171552+190498)],{}else j,U=-278359-(-278391),306413+-306411 a=b[W[1292844171%10260668]]r=a%j j=-769379-(-769392)c=1484595387%14744769 t=b[W[232545+-232542]]n=t-r t=35836763%5119533 l=n/t a=j-l n=b[W[-603474-(-603478)]]f=b[W[299035-299033]]s=U^a a,Z=nil,966543+-966287 k=f/s s=-416411-(-416412)t=n(k)n=1033010472560%4304248976 l=t%n t=416603592%3204643 n=t^r j=l/n n=b[W[388491-388487]]f=j%s s=-43929+4295011225 k=f*s t=n(k)s,m=986846+-986590,948590-948334 n=b[W[-569694-(-569698)]]k=n(j)l=t+k t,f=369761-304225,105680+-40144 n=l%t k=l-n t=k/f f=n%s F=n%m j,l=nil,nil U=n-F F=-166922+167178 s=U/F F,r=-862021-(-862277),nil U=t%F M=t%Z n=nil m=t-M t,M=nil,814821+-814565 F=m/M k={f;s;U,F}b[W[-816886-(-816887)]]=k end end else if c>900410356%13659966 then if 12125738-(-524716)>c then j=b[W[119899782%4995824]]a=j==r D,c=a,-1005123+14984546 elseif c<3050591918%24697758 then c=1761028177%13808224>241314558%20595395 b[a]=c c=4157614-(-316295)else F=F+m s,Z=F<=U,not M s=Z and s Z=U<=F Z=M and Z s=Z or s Z=765098+7412568 c=s and Z s=1032963052%14310062 c=c or s end else if 623560+11625525>c then M=e()j,m,B,U,s=nil,{},p(687087+-668179),nil,nil Z=R(3252500-919491,{M;k;n,t})Q,F={},nil b[M]=m K=nil t=S(t)U,d,N,c=p(799422+-780490),p(125615056%916760),p(1916404609%15209410),G[p(-831115+850036)]m=e()b[m]=Z Z={}I=e()b[I]=Z F=22126429561272-948601 Z=G[N]O=b[I]v,t={[d]=O;[B]=K},p(-454122+473059)N=Z(Q,v)b[a]=N Z=i(3624499098%21407594,{I,M,f;k;n,m})b[l]=Z M=S(M)I=S(I)D={}m=S(m)f=S(f)k=S(k)n=S(n)n=G[t]k=b[a]f=b[l]s=f(U,F)t=k[s]j=n[t]t=g(12428285-(-563760),{a;l})l=S(l)n=j(t)a=S(a)elseif 4552073908%28022768>c then c=F c,D=U and 851013223%24552437 or-191475+11206785,U else c=b[W[879618756%6564319]]a=b[W[663720+-663709]]r[c]=a c=b[W[584645578%3230086]]a={c(r)}D,c={z(a)},G[p(1097751646%8781862)]end end end end else if c<2937991879%28949012 then if c<14088963-192460 then if 14164078-684479>c then if 201326+12845095>c then l=12834712839066-216130 D=b[W[1007254-1007253]]r=b[W[648586-648584]]j=p(2179615803%10632180)a=r(j,l)c=D[a]r=e()D=p(1331888926%12218991)b[r]=c c=G[D]j=C(5683323-756223,{r})l={c(j)}a,D=l[2759512842%13016570],l[-379676+379677]j=D l=not j D=l c=l and-760363+14334730 or 10308992-(-715651)elseif 12995088-(-247726)>c then c,I=12327125-716009,-304271+32235748482865 m=b[W[76899328%3343449]]M=b[W[-932193+932195]]U,E=p(138882+-119977),p(1664287758%13208483)U=a[U]Z=M(E,I)F=m[Z]U=U(a,F)f=U else Z=p(402468088%2701001)M=G[Z]Z,c=p(304733+-285823),-288138+12580040 m=M[Z]U=m end else if c<12936819-(-726466)then c=D and 602827448%3597779 or 7712584-287655 elseif c<14777712-960951 then D,a,j=670273+14287110,p(-201148-(-220063)),9104566-279828 r=a^j c=D-r D,r=p(-380117+399057),c c=D/r D={c}c=G[p(-178873-(-197807))]else c,D=G[p(222879813%3277366)],{}end end else if c<4047278398%22039986 then if c<-407313+14324092 then f=b[a]s=578038964%15750312>=15268318-862119 D=f==s c=D and-11751+15513392 or 6715065-(-659527)elseif c<-890171+14822356 then D,j,n,a,c,l={},nil,nil,nil,G[p(992581156%12407028)],nil r=S(r)else j,k=j+n,not t a=j<=l a=k and a k=l<=j k=t and k a=k or a k=-751175+17183353 c=a and k a=12754503-275421 c=c or a end else if c<217771723%14556590 then r=nil b[W[940397465%7969470]]=D c=524276295%19911724 elseif 1534139626%20542150>c then c=290746+11041861 else a=b[W[69364+-69361]]j=-404405-(-404606)r=a*j a=97310+-97053 D=r%a b[W[495353+-495350]]=D j=121177893%5268604 a=b[W[989140-989137]]r=a~=j c=r and 4056055852%23787676 or 13804080-(-257469)end end end else if c>-553457+16159460 then if c>2123110846%26668942 then if 4496582558%18361546>c then w,Y=c,1020903-1020902 X=K[Y]Y=3512349176%23194755>=5152561621%20065307 q=X==Y T,c=q,q and 8467175-902034 or 943101851%11160224 elseif c<15970946-(-615288)then c=b[W[2417531062%10200553]]s,a,f=1046891+-1046636,j,-772141+772141 k=c(f,s)c=-68096+14010593 r[a]=k a=nil else N=e()v,K=p(-456022-(-474969)),844264-844263 b[N]=E Q=G[v]v=p(-647192-(-666087))D=Q[v]d,v,O=274230+-274130,177273286%5064951,602066+-601811 Q=D(v,d)v=e()q,d=p(411136+-392232),-604060-(-604060)b[v]=Q D=b[k]Q=D(d,O)d=e()O=-896604+896605 b[d]=Q P=1406762590%9134822 D=b[k]B=b[v]Q=D(O,B)O=e()b[O]=Q Q=b[k]B=Q(K,P)Q=-444439+444440 D=B==Q Q=e()P,u=p(560204923%2546300),-246584-(-256584)b[Q]=D B=p(-40713+59614)w=G[q]X=b[k]J=715281-715281 Y={X(J,u)}q=w(z(Y))w=p(-525343+544266)T=q..w K=P..T D=p(-604395+623324)D=Z[D]D=D(Z,B,K)B=e()P=p(71436+-52529)T=H(-664018+10627875,{k;N;F;j,a,I;Q;B;v;O,d,s})b[B]=D K=G[P]P={K(T)}D={z(P)}K=D D=b[Q]c=D and 3398678109%25299330 or 2911878200%20145514 end else if 2810311333%28515272>c then c=1357828730%10725396<=11923042-(-656027)b[W[215322+-215321]]=c D,c={},G[p(-459420-(-478339))]elseif 2146512627%28405682>c then r,D=p(66800726%359042),p(299290134%9975707)c=G[D]D=c(r)c,D=G[p(1044728-1025810)],{}else c,Z=s,p(-655953+674860)s=e()m=-1727-(-1792)b[s]=D D=b[k]F=137228-137225 U=D(F,m)F=e()b[F]=U M=G[Z]D,V=206758-206758,p(556333-537429)U=D D=553083-553083 m=D E=g(752352+9975979,{})Z={M(E)}D={z(Z)}Z,M,E=-785177+785179,D,p(132772275%750019)D=M[Z]Z=D D=G[E]I=b[j]y=G[V]V=y(Z)y=p(-823272+842173)h=I(V,y)I={h()}c=3032950-927939 E=D(z(I))I=e()D=-307400-(-307401)b[I]=E E=b[F]h=E E=933994-933993 y=E E=230894+-230894 V=y<E E=D-y end end else if 14450506-(-534048)>c then if-772272+15135778>c then q,c=804638+-804637,581317153%13667315 w=K[q]P=w elseif c<384396+14193749 then Q,M=not N,I+M m=Z>=M m=Q and m Q=Z<=M Q=N and Q m=Q or m Q=344991+7916090 c=m and Q m=196486+7582474 c=c or m else r=p(310949-292025)c=G[r]a=b[W[-723847-(-723855)]]j=582475+-582475 r=c(a,j)c=14682735-(-842508)end else if 14418180-(-991663)>c then f,D=p(1233355531%15812008),p(-744495+763407)c=G[D]s=o(3650971353%23465930,{})r=b[W[651791+-651787]]l=p(-214555+233459)j=G[l]k=G[f]f={k(s)}k,t=-71944-(-71946),{z(f)}n=t[k]l=j(n)j=p(452617-433716)a=r(l,j)r={a()}D=c(z(r))a=b[W[898701+-898696]]r,c=D,a and 13072125-526075 or 5417225882%27427647 D=a elseif-112872+15626314>c then c=-43698+7418290 else c={}j=b[W[1197650921%10149584]]r,a=c,-453993-(-453994)c,l=3089735055%30154829,j j=672004-672003 n=j j=145494-145494 t=n<j j=a-n end end end end end end end c=#x return z(D)end,function()a=2914553016%15585845+a r[a]=2466618265%11419529 return a end return(n(823795+252821,{}))(z(D))end)(getfenv and getfenv()or _ENV,unpack or table[p(16655778%8318434)],setmetatable,select,{...},getmetatable,newproxy)end)(...)
+---====== Safe sprint loader (I want this script to be as long as possible) ======---
+task.spawn(function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Doors-Nightmare-Mode-Fixed/refs/heads/main/Sprint%20system.lua"))()
+end)
+---====== Custom guiding light music ======---
+task.spawn(function()
+local filename = "custom_music_guiding_light.mp3"
+local url = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/ScreenRecording_06-07-2026%2010-21-18_1.mp3"
+
+if not isfile(filename) then
+    local success, response = pcall(function()
+        return game:HttpGet(url)
+    end)
+    
+    if success and response then
+        writefile(filename, response)
+    else
+        warn("Failed to download the music file.")
+        return
+    end
+end
+
+local asset = getcustomasset(filename)
+
+local localPlayer = game.Players.LocalPlayer
+local playerGui = localPlayer:WaitForChild("PlayerGui")
+local healthMusic = playerGui:WaitForChild("MainUI"):WaitForChild("Initiator"):WaitForChild("Main_Game"):WaitForChild("Health"):WaitForChild("Music"):WaitForChild("Blue")
+
+healthMusic.SoundId = asset
+if healthMusic.IsPlaying then
+    healthMusic:Stop()
+    healthMusic:Play()
+end
+end)
+
+---====== Custom area titles ======---
+task.spawn(function()
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local SoundService = game:GetService("SoundService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local LocalPlayer = Players.LocalPlayer
+local TitleLocation
+pcall(function()
+	local funcs = loadstring(game:HttpGet("https://github.com/localplayerr/Doors-stuff/raw/refs/heads/main/Functions"))()
+	if type(funcs) == "table" and type(funcs.TitleLocation) == "function" then
+		TitleLocation = funcs.TitleLocation
+	end
+end)
+
+if not TitleLocation then
+	TitleLocation = function(text, duration)
+		duration = duration or 5
+		local playerGui = LocalPlayer:WaitForChild("PlayerGui")
+		local mainUI = playerGui:FindFirstChild("MainUI")
+
+		if mainUI and mainUI:FindFirstChild("Initiator") then
+			local ok = pcall(function()
+				local mainGame = require(mainUI.Initiator.Main_Game)
+				if mainGame and mainGame.caption then
+					mainGame.caption(text, true)
+				end
+			end)
+			if ok then return end
+		end
+
+		local gui = Instance.new("ScreenGui")
+		gui.Name = "CustomRoomTitle"
+		gui.ResetOnSpawn = false
+		gui.Parent = playerGui
+
+		local label = Instance.new("TextLabel")
+		label.Size = UDim2.new(0.6, 0, 0.08, 0)
+		label.Position = UDim2.new(0.2, 0, 0.15, 0)
+		label.BackgroundTransparency = 1
+		label.Text = text
+		label.TextColor3 = Color3.fromRGB(255, 235, 200)
+		label.TextStrokeTransparency = 0.3
+		label.Font = Enum.Font.Oswald
+		label.TextScaled = true
+		label.TextTransparency = 1
+		label.Parent = gui
+
+		TweenService:Create(label, TweenInfo.new(0.6), { TextTransparency = 0 }):Play()
+		task.wait(duration)
+		local fadeOut = TweenService:Create(label, TweenInfo.new(0.8), { TextTransparency = 1 })
+		fadeOut:Play()
+		fadeOut.Completed:Wait()
+		gui:Destroy()
+	end
+end
+
+local function getOrCreateSound(url, fileName)
+	local fullPath = fileName .. ".mp3"
+
+	if not (writefile and getcustomasset) then
+		return nil
+	end
+
+	if isfile and isfile(fullPath) and readfile then
+		local content = readfile(fullPath)
+		if #content < 500 or content:find("<!DOCTYPE html>") or content:find("404: Not Found") then
+			if delfile then delfile(fullPath) end
+		end
+	end
+
+	if not (isfile and isfile(fullPath)) then
+		local success, data = pcall(function()
+			return game:HttpGet(url)
+		end)
+		if success and data and #data > 500 and not data:find("<!DOCTYPE html>") then
+			writefile(fullPath, data)
+		else
+			warn("[Nightmare Titles] Failed to download audio:", url)
+			return nil
+		end
+	end
+
+	local ok, asset = pcall(function()
+		return getcustomasset(fullPath)
+	end)
+	return ok and asset or nil
+end
+
+local function playCustomSound(soundId, maxDuration, playbackSpeed, customVolume)
+	if not soundId or soundId == "" then return end
+
+	local sound = Instance.new("Sound")
+	sound.SoundId = soundId
+	sound.Volume = customVolume or 1.3
+	sound.PlaybackSpeed = playbackSpeed or 1
+	sound.Parent = SoundService
+	sound:Play()
+
+	if maxDuration then
+		task.delay(maxDuration, function()
+			if sound and sound.Parent then
+				local tween = TweenService:Create(sound, TweenInfo.new(0.5), { Volume = 0 })
+				tween:Play()
+				tween.Completed:Connect(function()
+					sound:Stop()
+					sound:Destroy()
+				end)
+			end
+		end)
+	else
+		task.delay(30, function()
+			if sound and sound.Parent then
+				sound:Destroy()
+			end
+		end)
+	end
+end
+
+local function checkForHerb(roomInstance)
+	if not roomInstance then return false end
+	if roomInstance:FindFirstChild("Green_Herb") then return true end
+	if roomInstance:FindFirstChild("Assets") and roomInstance.Assets:FindFirstChild("Green_Herb") then return true end
+	for _, desc in ipairs(roomInstance:GetDescendants()) do
+		if desc.Name == "Green_Herb" then
+			return true
+		end
+	end
+	return false
+end
+
+local triggeredRooms = {}
+
+local function onRoomEntered(roomValue)
+	if triggeredRooms[roomValue] then return end
+	triggeredRooms[roomValue] = true
+
+	task.spawn(function()
+		local currentRoom = workspace.CurrentRooms:FindFirstChild(tostring(roomValue))
+
+		if roomValue == 1 then
+			task.spawn(TitleLocation, "The Nightmare Hotel", 5)
+			local soundAsset = getOrCreateSound("https://github.com/kodbolx/kodbolhub/blob/main/Nightmare%20Mode/Sounds/entrance.mp3?raw=true", "NightmareHotelEntrance")
+			playCustomSound(soundAsset)
+
+		elseif roomValue == 49 then
+			task.spawn(TitleLocation, "The Old Library", 5)
+			local soundAsset = getOrCreateSound("https://github.com/idkman60093/Audio/raw/refs/heads/main/LibraryTitleSound.mp3", "LibraryTitleSound")
+			playCustomSound(soundAsset)
+
+		elseif roomValue == 52 then
+			task.spawn(TitleLocation, "The Darkness", 5)
+			playCustomSound("rbxassetid://126711047271197", nil, 0.5, 3.5)
+
+		elseif roomValue == 89 then
+			task.spawn(TitleLocation, "The Courtyard", 5)
+			local soundAsset = getOrCreateSound("https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/LA_The_Courtyard_in-game%20(2).mp3", "CourtyardEntrance")
+			playCustomSound(soundAsset)
+
+		elseif roomValue == 90 then
+			task.spawn(TitleLocation, "The Garden", 5)
+			local soundAsset = getOrCreateSound("https://github.com/Sosnen/Ping-s-Dumbass-projects-/blob/main/Dark-Depths_Entrencebetter.mp3?raw=true", "LonelyGardenEntrance")
+			playCustomSound(soundAsset)
+
+		elseif roomValue == 100 then
+			task.spawn(TitleLocation, "The Abandoned Power Station", 5)
+			local soundAsset = getOrCreateSound("https://github.com/XAtomMaster339871/dkrsoilcfrkjghfhgrthngnrtuyghrtuhngur/raw/refs/heads/main/chasesc9.mp3", "PowerStationEntrance")
+			playCustomSound(soundAsset, 1.5)
+		end
+
+		if checkForHerb(currentRoom) then
+			task.spawn(TitleLocation, "The Infirmary", 5)
+			local soundAsset = getOrCreateSound("https://github.com/Sosnen/Ping-s-Dumbass-projects-/blob/main/Ambience_Infirmary_Entrence.mp3?raw=true", "InfirmaryEntrance")
+			playCustomSound(soundAsset)
+		end
+	end)
+end
+
+ReplicatedStorage.GameData.LatestRoom.Changed:Connect(onRoomEntered)
+onRoomEntered(ReplicatedStorage.GameData.LatestRoom.Value)
+end)
+
+--====== Caption text ======---
+task.spawn(function()
+local function caption(text)
+require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game).caption(text, true)
+end
+
+caption("You have executed nightmare mode made by Kodbol")
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+caption("Nightmare mode initiated")
+task.wait(2)
+caption("Made by Kodbol (Scripter) and Asif (Helper)")
+task.wait(2)
+caption("Fixed by Noob_Playzz")
+end)
+
+---====== [{(*ENTITY ATTACK LOOPS*)}] ======---
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+
+---====== Hungry ======---
+task.spawn(function()
+while true do
+task.wait(math.random(6, 100))
+local Players = game:GetService("Players")
+local Workspace = game:GetService("Workspace")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local player = Players.LocalPlayer
+
+local function spawnShocker()
+    local character = player.Character or player.CharacterAdded:Wait()
+    local humanoid = character:WaitForChild("Humanoid")
+    local rootPart = character:WaitForChild("HumanoidRootPart")
+
+    local shockerModel = game:GetObjects("rbxassetid://91149449465537")[1]
+    shockerModel.PrimaryPart = shockerModel:FindFirstChild("HumanoidRootPart") or shockerModel:FindFirstChildWhichIsA("Part")
+    
+    local camera = Workspace.CurrentCamera
+    shockerModel:SetPrimaryPartCFrame(camera.CFrame * CFrame.new(0, 0, -7))
+    shockerModel.Parent = Workspace
+
+    local oogaBoogaaPart = shockerModel:WaitForChild("OOGA BOOGAAAA")
+    local horrorScream = oogaBoogaaPart:WaitForChild("HORROR SCREAM 15")
+
+    local lookDuration = 3
+    local startTime = tick()
+
+    while true do
+        task.wait(0.1)
+
+        if not character or not rootPart or humanoid.Health <= 0 then
+            break
+        end
+
+        local angle = (oogaBoogaaPart.Position - rootPart.Position).Unit
+        local direction = camera.CFrame.LookVector
+
+        if angle:Dot(direction) > 0.9 then
+            if tick() - startTime >= lookDuration then
+                horrorScream:Play()
+                humanoid:TakeDamage(30)
+
+                if humanoid.Health <= 0 then
+                    ReplicatedStorage.GameStats["Player_" .. player.Name].Total.DeathCause.Value = "Shocker"
+                    firesignal(ReplicatedStorage.RemotesFolder.DeathHint.OnClientEvent, {
+                        "Oh I wasn't expecting you to find this place",
+                        "Oh you died to this one",
+						"It doesn't like to be starred at",
+						"So maybe call it hungry",
+						"Anyway it would help me if you tried again"
+                    }, "Yellow")
+                end
+
+                local speed = 10
+                local targetPosition = rootPart.Position
+
+                while oogaBoogaaPart.Position.Y > targetPosition.Y do
+                    local directionToPlayer = (targetPosition - oogaBoogaaPart.Position).Unit
+                    oogaBoogaaPart.Position = oogaBoogaaPart.Position + directionToPlayer * speed * 0.1
+                    task.wait(0.1)
+                end
+
+                break
+            end
+        else
+            break
+        end
+    end
+    if oogaBoogaaPart and oogaBoogaaPart.Parent then
+        oogaBoogaaPart.CanCollide = false
+        oogaBoogaaPart.Anchored = false
+    end
+
+    task.wait(3)
+    if shockerModel and shockerModel.Parent then
+        shockerModel:Destroy()
+    end
+
+    ---====== One-time achievement lock ======---
+    if workspace:GetAttribute("ShockerAchievementExecuted") then
+        return
+    end
+
+    workspace:SetAttribute("ShockerAchievementExecuted", true)
+    ---====== Load achievement giver ======---
+    local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+    ---====== Display achievement ======---
+    achievementGiver({
+        Title = "Hungry Experience",
+        Desc = "I want to eat you",
+        Reason = "Encounter Hungry",
+        Image = "rbxassetid://89349495921113"
+    })
+end
+
+spawnShocker()
+end
+end)
+
+---====== fire guardian ======---
+task.spawn(function()
+	local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+	local SoundService = game:GetService("SoundService")
+
+	local function playGitHubAudio(rawUrl, fileName, volume)
+		if isfile and isfile(fileName) and readfile then
+			local data = readfile(fileName)
+			if #data < 500 or data:find("<!DOCTYPE html>") then
+				if delfile then delfile(fileName) end
+			end
+		end
+
+		if not isfile(fileName) then
+			local success, audioData = pcall(function()
+				return game:HttpGet(rawUrl)
+			end)
+			if success and audioData and #audioData > 500 and not audioData:find("<!DOCTYPE html>") then
+				writefile(fileName, audioData)
+			else
+				warn("[Fire Guardian] Failed to download sound:", rawUrl)
+				return
+			end
+		end
+
+		local getAsset = getcustomasset or getsynasset
+		local success, assetId = pcall(function()
+			return getAsset(fileName)
+		end)
+
+		if success and assetId then
+			local sound = Instance.new("Sound")
+			sound.SoundId = assetId
+			sound.Volume = volume or 3
+			sound.Parent = SoundService
+			sound:Play()
+			sound.Ended:Connect(function()
+				sound:Destroy()
+			end)
+		else
+			warn("[Fire Guardian] Failed to play local asset:", fileName)
+		end
+	end
+
+while true do
+task.wait(180)
+if LatestRoom.Value ~= 50 and LatestRoom.Value ~= 100 then
+local soundUrl = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/main/Video%20Project%205.mp3"
+
+playGitHubAudio(soundUrl, "FireGuardianWarn.mp3", 3)
+
+--- wait until room is changed
+LatestRoom.Changed:Wait()
+playGitHubAudio(soundUrl, "FireGuardianSpawn.mp3", 3)
+--- make room red
+local function makeCurrentRoomRed()
+    local TweenService = game:GetService("TweenService")
+    local tweenInfo = TweenInfo.new(2)
+    
+    -- Create the temporary ColorCorrectionEffect
+    local colorEffect = Instance.new("ColorCorrectionEffect")
+    colorEffect.Name = "Jen"
+    colorEffect.Brightness = 0.05
+    colorEffect.Contrast = 0
+    colorEffect.Saturation = 0
+    colorEffect.TintColor = Color3.fromRGB(255, 255, 255)
+    colorEffect.Enabled = true
+    colorEffect.Parent = game:GetService("Lighting")
+
+    -- Fade screen to red (2 seconds)
+    local fadeIn = TweenService:Create(colorEffect, tweenInfo, {
+        Contrast = 1,
+        Saturation = 1,
+        TintColor = Color3.fromRGB(255, 0, 0),
+    })
+    fadeIn:Play()
+    fadeIn.Completed:Wait()
+
+    -- Fade screen back to normal (2 seconds)
+    local fadeOut = TweenService:Create(colorEffect, tweenInfo, {
+        Contrast = 0,
+        Saturation = 0,
+        TintColor = Color3.fromRGB(255, 255, 255),
+        Brightness = 0,
+    })
+    fadeOut:Play()
+    fadeOut.Completed:Wait()
+    
+    -- Clean up effect
+    colorEffect:Destroy()
+end
+
+task.spawn(makeCurrentRoomRed)
+
+--- load spawner
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+
+--- create entity
+local EntityConfig = {
+    Model = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/fire%20guardian%20remake.rbxm",
+    CustomName = "Fire Guardian",
+
+    Speed = 150,
+    DelayTime = 4,
+    HeightOffset = 0,
+    BackwardsMovement = false,
+
+    Rebounding = {
+        Enabled = false,
+        Min = 1,
+        Max = 2,
+        Delay = 0.75,
+    },
+
+    FlickerLights = { false, 0.5 },
+    BreakLights = true,
+    CamShake = { true, { 1.5, 20, 0.1, 1 }, 100 },
+
+    CanKill = true,
+    KillRange = 40,
+
+    Jumpscare = {
+        true,
+        {
+            Image1 = "rbxassetid://0",
+            Image2 = "rbxassetid://12827419282",
+            Sound1 = { "0", { Volume = 1 } },
+            Sound2 = { "0", { Volume = 1.5 } },
+            Tease = { false, Min = 3, Max = 8 },
+            Flashing = { true, Color3.fromRGB(255, 0, 0) },
+            Shake = true,
+        },
+    },
+
+    CustomDialog = {
+        "You died to an entity known as fire guardian",
+        "It cues it's arrival by making a loud noise and turning the lights red",
+        "Hide..."
+    },
+}
+
+--- safe loader
+local entity = Spawner.createEntity(EntityConfig)
+if not entity then
+    warn("Failed to create entity")
+    return
+end
+
+--- advanced
+entity.Debug.OnEntitySpawned = function()
+    print ("Entity has spawned!")
+end
+
+entity.Debug.OnEntityStartMoving = function()
+    print ("Entity has started moving!")
+end
+
+entity.Debug.OnEntityEnteredRoom = function(room)
+    print("Entity has entered room!")
+end
+
+entity.Debug.OnEntityFinishedRebound = function()
+    print("Entity rebounding is set to false")
+end
+
+entity.Debug.OnLookAtEntity = function()
+    print("Player has looked at entity!")
+end
+
+entity.Debug.OnDeath = function()
+    local SoundService = game:GetService("SoundService")
+
+local function playGitHubAudio(rawUrl, fileName, volume, looped)
+    if not isfile(fileName) then
+        local success, audioData = pcall(function()
+            return game:HttpGet(rawUrl)
+        end)
+        
+        if success and audioData then
+            writefile(fileName, audioData)
+        else
+            warn("Failed to download audio from GitHub: " .. tostring(rawUrl))
+            return
+        end
+    end
+
+    local assetFunc = getcustomasset or getsynasset
+    local success, assetId = pcall(function()
+        return assetFunc(fileName)
+    end)
+
+    if not success or not assetId then
+        warn("Failed to load local audio asset: " .. fileName)
+        return
+    end
+
+    local sound = Instance.new("Sound")
+    sound.SoundId = assetId
+    sound.Volume = volume or 3
+    sound.Looped = looped or false
+    sound.Parent = SoundService
+    sound:Play()
+
+    if not sound.Looped then
+        sound.Ended:Connect(function()
+            sound:Destroy()
+        end)
+    end
+
+    return sound
+end
+
+playGitHubAudio(
+    "https://github.com/beanzjsjwj/doors-monsters-models/raw/refs/heads/main/fuzzy-jumpscare-80560.mp3",
+    "FireGuardiankill.mp3",
+    10,
+    false
+)
+end
+
+entity.Debug.OnEntityDespawned = function()
+    print("Entity has despawned!")
+end
+
+--- Run entity
+Spawner.runEntity(entity)
+end
+end
+end)
+
+---====== The Conjoinment ======---
+task.spawn(function()
+local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+while true do
+task.wait(500)
+if LatestRoom.Value ~= 50 and LatestRoom.Value ~= 100 then
+--- load spawner
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+
+--- create entity
+local EntityConfig = {
+    Model = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/conjoinment.rbxm",
+    CustomName = "The conjoinment",
+    Speed = 200,
+    DelayTime = 4,
+    HeightOffset = 1,
+    BackwardsMovement = false,
+
+    Rebounding = {
+        Enabled = true,
+        Min = 4,
+        Max = 6,
+        Delay = 0.1,
+    },
+
+    FlickerLights = { true, 1 },
+    BreakLights = true,
+    CamShake = { true, { 1.5, 30, 0.1, 1 }, 100 },
+    CanKill = true,
+    KillRange = 40,
+
+    Jumpscare = {
+        true,
+        {
+            Image1 = "rbxassetid://00000000000000",
+            Image2 = "rbxassetid://97775542646419",
+            Sound1 = { "0000000000", { Volume = 0 } },
+            Sound2 = { "0000000000", { Volume = 0 } },
+            Tease = { false, Min = 3, Max = 8 },
+            Flashing = { true, Color3.fromRGB(255, 0, 0) },
+            Shake = true,
+        },
+    },
+
+    CustomDialog = {
+        "You died to The Conjoinment",
+        "Hide when you hear it's arrival!",
+    },
+}
+
+--- safe check
+local entity = Spawner.createEntity(EntityConfig)
+if not entity then
+    warn("Failed to create entity")
+    return
+end
+
+--- advanced
+entity.Debug.OnEntitySpawned = function()
+    print("Entity has spawned!")
+end
+
+entity.Debug.OnEntityStartMoving = function()
+    print("Entity has started moving")
+end
+
+entity.Debug.OnEntityEnteredRoom = function(room)
+    print("Entity has entered room")
+end
+
+entity.Debug.OnEntityFinishedRebound = function()
+    print("Entity has finished rebounding!")
+end
+
+entity.Debug.OnLookAtEntity = function()
+    print("Player has looked at entity")
+end
+
+entity.Debug.OnDeath = function()
+    
+	local url = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/MYEARS.mp3.mpeg"
+	local file = "conjoinmentjumpscare.mp3"
+
+	if not isfile(file) then
+		writefile(file, game:HttpGet(url))
+	end
+
+	local sound = Instance.new("Sound")
+	sound.SoundId = getcustomasset(file)
+	sound.Volume = 10
+	task.spawn(function()
+	sound:Play()
+	end)
+end
+
+entity.Debug.OnEntityDespawned = function()
+-- load giver
+local achievementGiver = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+
+-- display achievement
+achievementGiver({
+    Title = "Double Trouble",
+    Desc = "It wasn't just your vision blurring",
+    Reason = "Encounter and survive the conjoinment",
+    Image = "rbxassetid://13858222255541"
+})
+end
+
+--- run entity
+Spawner.runEntity(entity)
+end
+end
+end)
+
+---====== Silent ======---
+task.spawn(function()
+local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+while true do
+task.wait(math.random(200, 220))
+if LatestRoom.Value ~= 50 and LatestRoom.Value ~= 100 then
+--- load spawner
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+
+local fileName = "SilentArrivalSpawn.mp3"
+local soundUrl = "https://github.com/idkman60093/Audio/raw/refs/heads/main/Silent%20Arrival%20Sound.mp3"
+
+local jumpFileName = "A-300_Jumpscare.mp3"
+local jumpSoundUrl = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/A-300_Entity_Spawning.mp3.mpeg"
+
+if not isfile(fileName) then
+    writefile(fileName, game:HttpGet(soundUrl))
+end
+
+if not isfile(jumpFileName) then
+    writefile(jumpFileName, game:HttpGet(jumpSoundUrl))
+end
+
+--- Helpers
+local function playSpawnSound()
+    local success, assetId = pcall(function() return getcustomasset(fileName) end)
+    if success then
+        local sound = Instance.new("Sound")
+        sound.SoundId = assetId
+        sound.Volume = 3
+        sound.Parent = game:GetService("SoundService")
+        sound:Play()
+        game:GetService("Debris"):AddItem(sound, 10)
+    end
+end
+
+local function makeCurrentRoomBlue()
+    local TweenService = game:GetService("TweenService")
+    local Players = game:GetService("Players")
+
+    local localPlayer = Players.LocalPlayer
+    local character = localPlayer.Character or localPlayer.CharacterAdded:Wait()
+    local hrp = character:WaitForChild("HumanoidRootPart")
+
+    local TWEEN_INFO = TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    local TARGET_COLOR = Color3.fromRGB(0, 0, 255) -- Pure Blue
+
+    local function getCurrentRoom()
+        local workspaceRooms = workspace:FindFirstChild("CurrentRooms") or workspace:FindFirstChild("Rooms")
+        if not workspaceRooms then return nil end
+        
+        local currentRoomValue = workspace:FindFirstChild("CurrentRoom")
+        if currentRoomValue and workspaceRooms:FindFirstChild(tostring(currentRoomValue.Value)) then
+            return workspaceRooms[tostring(currentRoomValue.Value)]
+        end
+        
+        local closestRoom = nil
+        local shortestDistance = math.huge
+        
+        for _, room in ipairs(workspaceRooms:GetChildren()) do
+            local base = room:FindFirstChild("RoomStart") or room:FindFirstChild("PrimaryPart") or room:FindFirstChildWhichIsA("BasePart")
+            if base then
+                local distance = (hrp.Position - base.Position).Magnitude
+                if distance < shortestDistance then
+                    shortestDistance = distance
+                    closestRoom = room
+                end
+            end
+        end
+        return closestRoom
+    end
+
+    local currentRoom = getCurrentRoom()
+
+    if currentRoom then
+        for _, obj in ipairs(currentRoom:GetDescendants()) do
+            if obj:IsA("Model") and obj.Name == "LightStand" then
+                for _, item in ipairs(obj:GetDescendants()) do
+                    if item:IsA("Light") then
+                        TweenService:Create(item, TWEEN_INFO, { Color = TARGET_COLOR }):Play()
+                    elseif item:IsA("BasePart") then
+                        if item.Name == "LightFixture" or item.Name == "Neon" or item.Material == Enum.Material.Neon then
+                            item.Material = Enum.Material.Neon
+                            TweenService:Create(item, TWEEN_INFO, { Color = TARGET_COLOR }):Play()
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+--- jumpscare
+local isKilling = false
+local function startCustomJumpscare(targetEntity)
+    if isKilling then return end
+    isKilling = true
+
+    local customJumpSound
+    local customSuccess, customAssetId = pcall(function() return getcustomasset(jumpFileName) end)
+
+    local player = game.Players.LocalPlayer
+    local char = player.Character
+    local root = char and char:FindFirstChild("HumanoidRootPart")
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    local cam = workspace.CurrentCamera
+
+    if root then root.Anchored = true end
+
+    local freezePos = targetEntity:GetPivot()
+    local freezeConnection = game:GetService("RunService").Heartbeat:Connect(function()
+        if targetEntity and targetEntity.Parent then
+            targetEntity:PivotTo(freezePos)
+        end
+    end)
+
+    cam.CameraType = Enum.CameraType.Scriptable
+    local camConnection = game:GetService("RunService").RenderStepped:Connect(function()
+        if targetEntity and targetEntity.Parent then
+            local p = targetEntity:FindFirstChild("HumanoidRootPart") or targetEntity:FindFirstChildWhichIsA("BasePart")
+            if p then
+                cam.CFrame = CFrame.new(cam.CFrame.Position, p.Position)
+            end
+        end
+    end)
+
+    if customSuccess then
+        customJumpSound = Instance.new("Sound")
+        customJumpSound.SoundId = customAssetId
+        customJumpSound.Volume = 10
+        customJumpSound.Parent = game:GetService("SoundService")
+        customJumpSound:Play()
+    end
+
+    task.wait(0.15)
+
+    local s = Instance.new("Sound")
+    s.SoundId = "rbxassetid://7017782324"
+    s.PlaybackSpeed = 1.7
+    s.Volume = 0
+    s.Parent = game:GetService("SoundService")
+    s:Play()
+
+    local fadeTween = game:GetService("TweenService"):Create(s, TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Volume = 2.5 })
+    fadeTween:Play()
+
+    task.wait(2.85)
+
+    freezeConnection:Disconnect()
+    camConnection:Disconnect()
+    s:Destroy()
+    
+    if customJumpSound then customJumpSound:Destroy() end
+    if targetEntity and targetEntity.Parent then targetEntity:Destroy() end
+
+    if hum then hum.Health = 0 end
+    if char then char:BreakJoints() end
+    
+    if root then root.Anchored = false end
+    cam.CameraType = Enum.CameraType.Custom
+    isKilling = false
+end
+
+--- create entity
+local entity = Spawner.createEntity({
+    CustomName = "Silent",
+    Model = "https://github.com/kodbolx/kodbolhub/raw/400fd27e0297d11ec3c3a020e97dca02cbd0c1c2/Nightmare%20Mode/Models/Slient.rbxm",
+    Speed = 250,
+    DelayTime = 2,
+    HeightOffset = 1.5,
+    CanKill = false,
+    KillRange = 50,
+    BackwardsMovement = false,
+    BreakLights = true,
+    FlickerLights = { false, 1 },
+    Cycles = {
+        Min = 3,
+        Max = 3,
+        WaitTime = 0.5,
+    },
+    CamShake = {
+        true,
+        { 3.5, 20, 0.1, 1 },
+        100,
+    },
+    Jumpscare = { false },
+    CustomDialog = { "You died to an entity known as silent", "This entity is very powerful", "Hide when yhe lights turn blue", "Good luck..." }
+})
+
+--- Callbacks
+local entityActive = false
+
+entity.Debug.OnEntitySpawned = function()
+    entityActive = true
+    task.spawn(playSpawnSound)
+    makeCurrentRoomBlue()
+
+    task.spawn(function()
+        local DETECTION_RANGE = 50
+        while entityActive and not isKilling do
+            task.wait(0.05)
+            local player = game.Players.LocalPlayer
+            local char = player.Character
+            local root = char and char:FindFirstChild("HumanoidRootPart")
+            local isHiding = player:GetAttribute("Hiding") == true or (char and (char:GetAttribute("Hiding") == true or char:FindFirstChild("Hidden")))
+            local target = workspace:FindFirstChild("Silent")
+
+            if root and target and not isHiding then
+                local entityPart = target.PrimaryPart or target:FindFirstChildWhichIsA("BasePart")
+                if entityPart then
+                    local distance = (root.Position - entityPart.Position).Magnitude
+                    if distance <= DETECTION_RANGE then
+                        local rayParams = RaycastParams.new()
+                        rayParams.FilterDescendantsInstances = { char, target }
+                        rayParams.FilterType = Enum.RaycastFilterType.Exclude
+
+                        local ray = workspace:Raycast(entityPart.Position, (root.Position - entityPart.Position).Unit * distance, rayParams)
+                        if not ray then
+                            startCustomJumpscare(target)
+                            break
+                        end
+                    end
+                end
+            end
+        end
+    end)
+end
+
+entity.Debug.OnEntityDespawned = function()
+    entityActive = false
+    print("Silent destroyed/despawned")
+
+    if not getgenv().SilentAchievementExecuted then
+        getgenv().SilentAchievementExecuted = true
+
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()({
+            Title = "Scared",
+            Desc = "I won't harm you",
+            Reason = "Encounter Silent",
+            Image = "rbxassetid://70697566673795",
+        })
+    end
+end
+
+--- Run entity
+Spawner.runEntity(entity)
+end
+end
+end)
+
+---====== Fear ======---
+task.spawn(function()
+local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+while true do
+task.wait(math.random(280, 350))
+if LatestRoom.Value ~= 50 and LatestRoom.Value ~= 100 then
+--- Load spawner
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+local TweenService = game:GetService("TweenService")
+
+--- Config and assets
+local EntityAsset = "rbxassetid://115255506640233"
+local JumpscareImage = "rbxassetid://128068256827134"
+local isFirstSpawn = true
+
+--- Room colouring logic
+local function makeCurrentRoomPurple()
+    local Players = game:GetService("Players")
+    local localPlayer = Players.LocalPlayer
+    local character = localPlayer.Character or localPlayer.CharacterAdded:Wait()
+    local hrp = character:WaitForChild("HumanoidRootPart")
+
+    local TWEEN_INFO = TweenInfo.new(1.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+    local TARGET_COLOR = Color3.fromRGB(150, 0, 255) -- Purple
+
+    local function getCurrentRoom()
+        local workspaceRooms = workspace:FindFirstChild("CurrentRooms") or workspace:FindFirstChild("Rooms")
+        if not workspaceRooms then return nil end
+        
+        local currentRoomValue = workspace:FindFirstChild("CurrentRoom")
+        if currentRoomValue and workspaceRooms:FindFirstChild(tostring(currentRoomValue.Value)) then
+            return workspaceRooms[tostring(currentRoomValue.Value)]
+        end
+        
+        local closestRoom = nil
+        local shortestDistance = math.huge
+        
+        for _, room in ipairs(workspaceRooms:GetChildren()) do
+            local base = room:FindFirstChild("RoomStart") or room:FindFirstChild("PrimaryPart") or room:FindFirstChildWhichIsA("BasePart")
+            if base then
+                local distance = (hrp.Position - base.Position).Magnitude
+                if distance < shortestDistance then
+                    shortestDistance = distance
+                    closestRoom = room
+                end
+            end
+        end
+        return closestRoom
+    end
+
+    local currentRoom = getCurrentRoom()
+
+    if currentRoom then
+        for _, obj in ipairs(currentRoom:GetDescendants()) do
+            if obj:IsA("Model") and obj.Name == "LightStand" then
+                for _, item in ipairs(obj:GetDescendants()) do
+                    if item:IsA("Light") then
+                        TweenService:Create(item, TWEEN_INFO, { Color = TARGET_COLOR }):Play()
+                    elseif item:IsA("BasePart") then
+                        if item.Name == "LightFixture" or item.Name == "Neon" or item.Material == Enum.Material.Neon then
+                            item.Material = Enum.Material.Neon
+                            TweenService:Create(item, TWEEN_INFO, { Color = TARGET_COLOR }):Play()
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+--- 2D jumpscare
+local isKilling = false
+
+local function runJumpscare(targetModel)
+    if isKilling then return end
+    isKilling = true
+
+    local Players = game:GetService("Players")
+    local player = Players.LocalPlayer
+    local playerGui = player:WaitForChild("PlayerGui")
+    local char = player.Character
+
+    local gui = Instance.new("ScreenGui")
+    gui.IgnoreGuiInset = true
+    gui.DisplayOrder = 999999
+    gui.ResetOnSpawn = false
+    gui.Parent = playerGui
+
+    local flash = Instance.new("Frame")
+    flash.Size = UDim2.new(1, 0, 1, 0)
+    flash.BorderSizePixel = 0
+    flash.BackgroundColor3 = Color3.new(0, 0, 0)
+    flash.ZIndex = 10
+    flash.Parent = gui
+
+    local image = Instance.new("ImageLabel")
+    image.AnchorPoint = Vector2.new(0.5, 0.5)
+    image.Position = UDim2.new(0.5, 0, 0.5, 0)
+    image.Size = UDim2.new(0, 300, 0, 420)
+    image.BackgroundTransparency = 1
+    image.Image = JumpscareImage
+    image.ZIndex = 11
+    image.Parent = gui
+
+    local killSound = targetModel and targetModel:FindFirstChild("Kill", true)
+    if killSound then
+        local s = killSound:Clone()
+        s.Parent = game:GetService("SoundService")
+        s.Volume = 3
+        s:Play()
+        game:GetService("Debris"):AddItem(s, 5)
+    end
+
+    TweenService:Create(
+        image,
+        TweenInfo.new(1.2, Enum.EasingStyle.Exponential, Enum.EasingDirection.Out),
+        { Size = UDim2.new(0, 3500, 0, 3500) }
+    ):Play()
+
+    task.spawn(function()
+        local duration = 1.2
+        local start = os.clock()
+
+        while os.clock() - start < duration do
+            if math.random(1, 2) == 1 then
+                flash.BackgroundColor3 = Color3.fromRGB(150, 0, 255)
+            else
+                flash.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+            end
+
+            image.Rotation = math.random(-5, 5)
+            image.Position = UDim2.new(0.5, math.random(-25, 25), 0.5, math.random(-25, 25))
+            task.wait(0.01)
+        end
+
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        if hum then hum.Health = 0 end
+        if char then char:BreakJoints() end
+
+        gui:Destroy()
+        isKilling = false
+    end)
+end
+
+game.Players.LocalPlayer.CharacterAdded:Connect(function()
+    isKilling = false
+end)
+
+--- Proximity detection loop
+local activeFears = 0
+
+local function startDetectionLoop()
+    task.spawn(function()
+        while activeFears > 0 do
+            task.wait(0.05)
+
+            if not isKilling then
+                local player = game.Players.LocalPlayer
+                local char = player.Character
+                local root = char and char:FindFirstChild("HumanoidRootPart")
+
+                local isHiding = player:GetAttribute("Hiding") == true
+                    or (char and char:GetAttribute("Hiding") == true)
+                    or (char and char:FindFirstChild("Hidden"))
+
+                if root and not isHiding then
+                    for _, v in ipairs(workspace:GetDescendants()) do
+                        if v.Name == "RushNew" and v:IsA("BasePart") then
+                            local dist = (root.Position - v.Position).Magnitude
+
+                            if dist <= 50 then
+                                local rayParams = RaycastParams.new()
+                                rayParams.FilterDescendantsInstances = { char, v.Parent }
+                                rayParams.FilterType = Enum.RaycastFilterType.Exclude
+
+                                local ray = workspace:Raycast(
+                                    v.Position,
+                                    (root.Position - v.Position).Unit * dist,
+                                    rayParams
+                                )
+
+                                if not ray then
+                                    runJumpscare(v.Parent)
+                                    break
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end)
+end
+
+--- Spawn cue and cam shake
+local cue2 = Instance.new("Sound")
+cue2.Parent = workspace
+cue2.Name = "Spawn"
+cue2.SoundId = "rbxassetid://5263560566"
+cue2.Volume = 4.5
+cue2.PlaybackSpeed = 0.8
+cue2:Play()
+game:GetService("Debris"):AddItem(cue2, 10)
+
+task.spawn(function()
+    local CameraShaker = require(game.ReplicatedStorage.CameraShaker)
+    local camera = workspace.CurrentCamera
+    local camShake = CameraShaker.new(Enum.RenderPriority.Camera.Value, function(shakeCf)
+        camera.CFrame = camera.CFrame * shakeCf
+    end)
+    camShake:Start()
+    camShake:ShakeOnce(10, 3, 0.1, 6, 2, 0.5)
+end)
+
+local screamConn
+screamConn = workspace.DescendantAdded:Connect(function(des)
+    if des:IsA("Sound") and des.Name == "Scream" and isFirstSpawn then
+        task.wait()
+        if des.Parent and des.Parent.Name == "RushNew" then
+            des.Volume = 3
+            des:Play()
+        end
+    end
+end)
+
+--- Entity factory helper
+local function createFearEntity(name, isFinal)
+    local entity = Spawner.createEntity({
+        CustomName = name,
+        Model = EntityAsset,
+        Speed = 300,
+        DelayTime = 2,
+        HeightOffset = -3.5,
+        CanKill = false,
+        KillRange = 50,
+        BackwardsMovement = false,
+        BreakLights = true,
+        FlickerLights = { false, 1 },
+        Rebounding = {
+            Enabled = true,
+            Min = 1,
+            Max = 1,
+            Delay = 1,
+        },
+        CamShake = { false, { 3.5, 20, 0.1, 1 }, 100 },
+        Jumpscare = { false },
+    })
+
+    if entity then
+        entity.Debug.OnEntitySpawned = function()
+            activeFears = activeFears + 1
+            if activeFears == 1 then
+                startDetectionLoop()
+            end
+        end
+
+        entity.Debug.OnEntityDespawned = function()
+            activeFears = math.max(0, activeFears - 1)
+
+            if isFinal then
+                if screamConn then screamConn:Disconnect() end
+                print("Fear4 fully despawned")
+
+                if not getgenv().FearAchievementExecuted then
+                    getgenv().FearAchievementExecuted = true
+
+                    loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()({
+                        Title = "Bleeding Shadows",
+                        Desc = "Behind every door, it gets closer.",
+                        Reason = "Encounter Fear",
+                        Image = "rbxassetid://116935563250287",
+                    })
+                end
+            end
+        end
+    end
+
+    return entity
+end
+
+local f1 = createFearEntity("Fear1", false)
+local f2 = createFearEntity("Fear2", false)
+local f3 = createFearEntity("Fear3", false)
+local f4 = createFearEntity("Fear4", true)
+---====== Sequential Room Spawning ======---
+task.spawn(function()
+-- ROOM 1
+makeCurrentRoomPurple()
+if f1 then task.spawn(Spawner.runEntity, f1) end
+-- ROOM 2
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+isFirstSpawn = false
+task.wait(2.5)
+makeCurrentRoomPurple()
+if f2 then task.spawn(Spawner.runEntity, f2) end
+-- ROOM 3
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+task.wait(2.5)
+makeCurrentRoomPurple()
+if f3 then task.spawn(Spawner.runEntity, f3) end
+-- ROOM 4
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+task.wait(2.5)
+makeCurrentRoomPurple()
+if f4 then task.spawn(Spawner.runEntity, f4) end
+end)
+end
+end
+end)
+
+---====== B-60 ======---
+task.spawn(function()
+while true do
+task.wait(math.random(500, 600))
+--- Load spawner
+local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+
+if workspace:FindFirstChild("SeekMovingNewClone") then return end
+
+--- Config
+local EntityName = "B-60"
+local ModelAssetID = 110509069639175
+local SoundFileName = "B60_HairJumpscare.mp3"
+local KillSoundID = ""
+
+if not isfile(SoundFileName) then
+    local success, audioData = pcall(function()
+        return game:HttpGet("https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/HAIR%20JUMPSCARE%20(1)%20(1).mp3")
+    end)
+    if success then
+        writefile(SoundFileName, audioData)
+    else
+        warn("[B-60]: Failed to download custom sound file.")
+    end
+end
+
+if isfile(SoundFileName) then
+    KillSoundID = getcustomasset(SoundFileName)
+else
+    KillSoundID = "rbxassetid://132942725846535"
+end
+
+local FaceIDs = {
+    "rbxassetid://136670659640633",
+    "rbxassetid://75913829175947",
+    "rbxassetid://104006131959186",
+    "rbxassetid://127262133246945"
+}
+
+--- Preloading content
+local ContentProvider = game:GetService("ContentProvider")
+task.spawn(function()
+    local assetsToPreload = {}
+    for _, faceId in ipairs(FaceIDs) do
+        local imgLabel = Instance.new("ImageLabel")
+        imgLabel.Image = faceId
+        table.insert(assetsToPreload, imgLabel)
+    end
+    pcall(function()
+        ContentProvider:PreloadAsync(assetsToPreload)
+    end)
+end)
+
+--- Logic functions
+local function AwardB60Achievement()
+    if not getgenv().B60AchievementExecuted then
+        getgenv().B60AchievementExecuted = true
+
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()({
+            Title = "Born From Static",
+            Desc = "Its smile never changes..",
+            Reason = "Encounter B-60",
+            Image = "rbxassetid://132194738560810",
+        })
+    end
+end
+
+local function forceRedTint(targetColor, duration)
+    local rooms = workspace:FindFirstChild("CurrentRooms")
+    if not rooms then return end
+
+    local originalColors = {}
+    local lights = {}
+
+    for _, room in pairs(rooms:GetChildren()) do
+        for _, v in pairs(room:GetDescendants()) do
+            if v:IsA("Light") then
+                table.insert(lights, v)
+                originalColors[v] = v.Color
+                v.Color = targetColor
+            end
+        end
+    end
+
+    task.spawn(function()
+        local start = tick()
+        while tick() - start < duration do
+            local elapsed = tick() - start
+            local progress = elapsed / duration
+
+            for _, light in ipairs(lights) do
+                if light and light.Parent then
+                    local orig = originalColors[light] or Color3.fromRGB(255, 255, 255)
+                    light.Color = targetColor:Lerp(orig, progress)
+                end
+            end
+            task.wait()
+        end
+
+        for _, light in ipairs(lights) do
+            if light and light.Parent then
+                light.Color = originalColors[light]
+            end
+        end
+    end)
+end
+
+local function smoothEarthquake(duration, maxIntensity)
+    local camera = workspace.CurrentCamera
+    local start = tick()
+    local connection
+
+    connection = game:GetService("RunService").RenderStepped:Connect(function()
+        local elapsed = tick() - start
+        if elapsed >= duration then
+            connection:Disconnect()
+            return
+        end
+
+        local currentIntensity = maxIntensity * (1 - (elapsed / duration))
+
+        camera.CFrame = camera.CFrame * CFrame.Angles(
+            math.rad(math.random(-currentIntensity, currentIntensity) / 10),
+            math.rad(math.random(-currentIntensity, currentIntensity) / 10),
+            math.rad(math.random(-currentIntensity, currentIntensity) / 10)
+        )
+    end)
+end
+
+--- Jumpscare logic exracted from hardcore
+local isKilling = false
+local function runHardJumpscare()
+    if isKilling then return end
+    isKilling = true
+
+    local player = game.Players.LocalPlayer
+    local char = player.Character
+    local gui = Instance.new("ScreenGui", player.PlayerGui)
+    gui.IgnoreGuiInset = true
+    gui.DisplayOrder = 1000
+
+    local s = Instance.new("Sound", game:GetService("SoundService"))
+    s.SoundId = KillSoundID
+    s.Volume = 4
+    s:Play()
+    game:GetService("Debris"):AddItem(s, 6)
+
+    local backgroundFrame = Instance.new("Frame", gui)
+    backgroundFrame.Size = UDim2.new(1, 0, 1, 0)
+    backgroundFrame.BackgroundColor3 = Color3.fromRGB(40, 0, 0)
+    backgroundFrame.BorderSizePixel = 0
+    backgroundFrame.BackgroundTransparency = 1
+
+    local spamContainer = Instance.new("Frame", gui)
+    spamContainer.Size = UDim2.new(1, 0, 1, 0)
+    spamContainer.BackgroundTransparency = 1
+
+    local phaseStart = tick()
+    local spamDuration = 0.8
+
+    while tick() - phaseStart < spamDuration do
+        local elapsed = tick() - phaseStart
+        local progress = elapsed / spamDuration
+
+        local img = Instance.new("ImageLabel", spamContainer)
+        img.BackgroundTransparency = 1
+        img.Image = FaceIDs[math.random(1, #FaceIDs)]
+        img.ImageColor3 = Color3.fromRGB(0, 0, 200)
+        img.Size = UDim2.new(0.85, 0, 0.85, 0)
+        img.AnchorPoint = Vector2.new(0.5, 0.5)
+        img.Position = UDim2.new(0.5 + math.random(-20, 20) / 100, 0, 0.5 + math.random(-20, 20) / 100, 0)
+        img.Rotation = math.random(-45, 45)
+
+        backgroundFrame.BackgroundTransparency = math.max(0.3, 1 - progress)
+
+        task.wait(0.04)
+        img:Destroy()
+    end
+
+    spamContainer:Destroy()
+    backgroundFrame.BackgroundTransparency = 0.3
+
+    local finalFace = Instance.new("ImageLabel", gui)
+    finalFace.Image = FaceIDs[math.random(1, #FaceIDs)]
+    finalFace.ImageColor3 = Color3.fromRGB(220, 0, 0)
+    finalFace.BackgroundTransparency = 1
+    finalFace.ImageTransparency = 0
+    finalFace.AnchorPoint = Vector2.new(0.5, 0.5)
+    finalFace.Position = UDim2.new(0.5, 0, 0.5, 0)
+    finalFace.Rotation = math.random(-60, 60)
+
+    local duration = 2.0
+    local zoomStart = tick()
+
+    while tick() - zoomStart < duration do
+        local elapsed = tick() - zoomStart
+        local progress = elapsed / duration
+
+        local size = 0.6 + (progress * 7.0)
+        finalFace.Size = UDim2.new(size, 0, size, 0)
+
+        if progress > 0.75 then
+            local fadeProgress = (progress - 0.75) / 0.25
+            finalFace.ImageTransparency = fadeProgress
+            backgroundFrame.BackgroundTransparency = 0.3 + (fadeProgress * 0.7)
+        else
+            finalFace.ImageTransparency = 0
+            backgroundFrame.BackgroundTransparency = 0.3
+        end
+
+        finalFace.Position = UDim2.new(0.5, math.random(-80, 80), 0.5, math.random(-80, 80))
+        task.wait()
+    end
+
+    local hum = char and char:FindFirstChildOfClass("Humanoid")
+    if hum then hum.Health = 0 end
+    if char then char:BreakJoints() end
+
+    local ReSt = game:GetService("ReplicatedStorage")
+    local gameStats = ReSt:FindFirstChild("GameStats")
+    local playerStats = gameStats and gameStats:FindFirstChild("Player_" .. player.Name)
+    local total = playerStats and playerStats:FindFirstChild("Total")
+    local deathCause = total and total:FindFirstChild("DeathCause")
+    if deathCause then
+        deathCause.Value = EntityName
+    end
+
+    local entityInfo = ReSt:FindFirstChild("EntityInfo")
+    local deathHint = entityInfo and entityInfo:FindFirstChild("DeathHint")
+    if deathHint and firesignal then
+        firesignal(deathHint.OnClientEvent, { "B-60 is fast. Hide and stay out of sight." }, "Blue")
+    end
+
+    task.wait(0.4)
+    gui:Destroy()
+    isKilling = false
+end
+
+game.Players.LocalPlayer.CharacterAdded:Connect(function()
+    isKilling = false
+end)
+
+--- Create entity
+local entity = Spawner.createEntity({
+    CustomName = EntityName,
+    Model = "rbxassetid://" .. tostring(ModelAssetID),
+    Speed = 416.67,
+    DelayTime = 4.5,
+    HeightOffset = -3.5,
+    CanKill = false,
+    KillRange = 55,
+    BackwardsMovement = false,
+    BreakLights = true,
+    FlickerLights = { true, 3 },
+    Rebounding = {
+        Enabled = true,
+        Min = 5,
+        Max = 5,
+        Delay = 1.2,
+    },
+    CamShake = {
+        true,
+        { 5, 45, 0.1, 1 },
+        150,
+    },
+    Jumpscare = { false },
+    CustomDialog = { "B-60 is fast. Hide and stay out of sight." }
+})
+
+--- Callbacks and animations
+local entityActive = false
+
+entity.Debug.OnEntitySpawned = function()
+    entityActive = true
+    task.spawn(function()
+        local eModel = workspace:WaitForChild(EntityName, 10)
+        if eModel then
+            local head = eModel:WaitForChild("Head", 5)
+            local faceEmitter = head and head:FindFirstChild("Face")
+
+            if faceEmitter and faceEmitter:IsA("ParticleEmitter") then
+                local idx = 1
+                while entityActive and eModel.Parent == workspace do
+                    faceEmitter.Texture = FaceIDs[idx]
+                    idx = (idx % #FaceIDs) + 1
+                    task.wait(0.05)
+                end
+            end
+        end
+    end)
+    task.spawn(function()
+        while entityActive do
+task.wait(0.05)
+if not isKilling then
+local player = game.Players.LocalPlayer
+local char = player.Character
+local root = char and char:FindFirstChild("HumanoidRootPart")
+local isHiding = player:GetAttribute("Hiding") == true
+or (char and char:GetAttribute("Hiding") == true)
+or (char and char:FindFirstChild("Hidden"))
+local target = workspace:FindFirstChild(EntityName)
+if root and target and not isHiding then
+local entityPart = target.PrimaryPart or target:FindFirstChildWhichIsA("BasePart")
+if entityPart then
+local dist = (root.Position - entityPart.Position).Magnitude
+if dist < 55 then
+local rayParams = RaycastParams.new()
+rayParams.FilterDescendantsInstances = { char, target }
+rayParams.FilterType = Enum.RaycastFilterType.Exclude
+local direction = (root.Position - entityPart.Position)
+local rayResult = workspace:Raycast(entityPart.Position, direction, rayParams)
+if not rayResult then
+runHardJumpscare()
+break
+end
+end
+end
+end
+end
+end
+end)
+end
+entity.Debug.OnEntityDespawned = function()
+entityActive = false
+AwardB60Achievement()
+forceRedTint(Color3.fromRGB(150, 0, 0), 8)
+smoothEarthquake(8, 55)
+end
+forceRedTint(Color3.fromRGB(0, 0, 255), 4.5)
+smoothEarthquake(4.5, 15)
+
+--- Run entity
+Spawner.runEntity(entity)
+end
+end)
+
+---======= A-60 ======---
+task.spawn(function()
+local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+while true do
+task.wait(300)
+if LatestRoom.Value ~= 50 and LatestRoom.Value ~= 100 then
+-- Services
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Lighting = game:GetService("Lighting")
+local TweenService = game:GetService("TweenService")
+local Debris = game:GetService("Debris")
+local RunService = game:GetService("RunService")
+
+local LocalPlayer = Players.LocalPlayer
+local Camera = workspace.CurrentCamera
+
+-- Load achievement giver
+local achievementOk, achievementGiver = pcall(function()
+    return loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+end)
+
+-- Helpers
+local function makeSound(url, name)
+    if not isfile(name .. ".mp3") then
+        writefile(name .. ".mp3", game:HttpGet(url))
+    end
+    local sound = Instance.new("Sound")
+    sound.SoundId = (getcustomasset or getsynasset)(name .. ".mp3")
+    return sound
+end
+
+local function deathMessage(hints, cause)
+    task.spawn(function()
+        for _ = 1, 50 do
+            task.wait()
+            ReplicatedStorage.GameStats["Player_" .. LocalPlayer.Name].Total.DeathCause.Value = cause
+            firesignal(ReplicatedStorage.RemotesFolder.DeathHint.OnClientEvent, hints, "Blue")
+        end
+    end)
+end
+
+-- Jumpscare
+local function playA60Jumpscare()
+    getgenv().death = true
+
+    local screenGui = Instance.new("ScreenGui")
+    screenGui.Name = "A60JumpscareGui"
+    screenGui.IgnoreGuiInset = true
+    screenGui.DisplayOrder = 999999
+    screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+    screenGui.Parent = LocalPlayer:WaitForChild("PlayerGui")
+
+    local scareFace = Instance.new("ImageLabel")
+    scareFace.Name = "JumpscareEnd"
+    scareFace.BackgroundTransparency = 1
+    scareFace.Position = UDim2.new(0.468, 0, 0.455, 0)
+    scareFace.Size = UDim2.new(0.064, 0, 0.088, 0)
+    scareFace.Image = "rbxassetid://0"
+    scareFace.ImageColor3 = Color3.fromRGB(255, 0, 4)
+    scareFace.Parent = screenGui
+
+    local fullFrame = Instance.new("ImageLabel")
+    fullFrame.Name = "Full"
+    fullFrame.BackgroundTransparency = 1
+    fullFrame.Position = UDim2.new(-0.061, 0, -0.224, 0)
+    fullFrame.Size = UDim2.new(1.122, 0, 1.447, 0)
+    fullFrame.Image = "rbxassetid://11151804223"
+    fullFrame.ImageTransparency = 1
+    fullFrame.Parent = screenGui
+
+    local camShaker = require(ReplicatedStorage.CameraShaker).new(
+        Enum.RenderPriority.Camera.Value,
+        function(cf)
+            Camera.CFrame = Camera.CFrame * cf
+        end
+    )
+    camShaker:Start()
+
+    local a60Model = workspace:FindFirstChild("A-60")
+    local rushNew = a60Model and a60Model:FindFirstChild("RushNew")
+
+    local a60Scare = nil
+    local keepClose = true
+
+    if rushNew then
+        a60Scare = rushNew:Clone()
+        a60Scare.Name = "A-60_SCARE"
+        a60Scare.Parent = Camera
+
+        for _, d in pairs(a60Scare:GetDescendants()) do
+            if d:IsA("Sound") then d:Destroy() end
+        end
+
+        task.spawn(function()
+            while a60Scare and a60Scare.Parent do
+                local ids = a60Scare:FindFirstChild("IMAGEIDS")
+                if ids then
+                    local children = ids:GetChildren()
+                    if #children > 0 then
+                        local pick = children[math.random(1, #children)]
+                        local main = a60Scare:FindFirstChild("Main")
+                        local face = main and main:FindFirstChild("Face")
+                        if face and pick:IsA("ImageLabel") then
+                            face.Texture = pick.Image
+                        end
+                    end
+                end
+                task.wait(Random.new():NextNumber(0, 0.02))
+            end
+        end)
+
+        local closeOffset = Vector3.new(0, -1.2, -5)
+        task.spawn(function()
+            while keepClose and a60Scare and a60Scare.Parent do
+                RunService.RenderStepped:Wait()
+                a60Scare.CFrame = a60Scare.CFrame:Lerp(
+                    Camera.CFrame * CFrame.new(closeOffset), 0.8
+                )
+            end
+            if a60Scare and a60Scare.Parent then
+                TweenService:Create(a60Scare, TweenInfo.new(1), {
+                    CFrame = Camera.CFrame * CFrame.new(Vector3.new(0, -1.2, 45)),
+                }):Play()
+            end
+        end)
+    end
+
+    local scream = makeSound(
+        "https://github.com/Kotyara19k-Doorsspawner/Random-files/blob/main/A60JumpscareOld.mp3?raw=true",
+        "asixtyScareOmg"
+    )
+    scream.Parent = workspace
+    scream.Volume = 6
+    scream:Play()
+
+    camShaker:ShakeOnce(25, 25, 0, 4, 90, 60)
+
+    local cc = Instance.new("ColorCorrectionEffect", Lighting)
+    TweenService:Create(cc, TweenInfo.new(0.5), {
+        Brightness = 0.2,
+        Contrast = 0.2,
+        Saturation = -0.2,
+        TintColor = Color3.fromRGB(255, 0, 4),
+    }):Play()
+
+    task.wait(0.5)
+    keepClose = false
+
+    if a60Scare then
+        local main = a60Scare:FindFirstChild("Main")
+        local face = main and main:FindFirstChild("Face")
+        if face then
+            scareFace.Image = face.Texture
+        end
+    end
+
+    TweenService:Create(scareFace, TweenInfo.new(0.5), {
+        Size = fullFrame.Size,
+        Position = fullFrame.Position,
+        Rotation = math.random(-20, 20),
+    }):Play()
+
+    TweenService:Create(cc, TweenInfo.new(10), {
+        Brightness = 0,
+        Contrast = 0,
+        Saturation = 0,
+        TintColor = Color3.fromRGB(255, 255, 255),
+    }):Play()
+
+    if replicatesignal then
+        replicatesignal(LocalPlayer.Kill)
+    else
+        local hum = LocalPlayer.Character and LocalPlayer.Character:FindFirstChildWhichIsA("Humanoid")
+        if hum then hum:TakeDamage(100) end
+    end
+
+    deathMessage({
+        "You died to an enitity designated as A-60",
+        "It can appear at any moment, a loud scream will anounce its presence",
+        "When you hear it spawn you must stay out of its reach as soon as possible",
+        "It knows exactly where you are so hiding in different places will not work..",
+    }, "A-60")
+
+    task.wait(0.5)
+    TweenService:Create(scareFace, TweenInfo.new(0.5), { ImageTransparency = 1 }):Play()
+    if a60Scare then Debris:AddItem(a60Scare, 1) end
+    Debris:AddItem(screenGui, 2)
+end
+
+-- 4. Entity Creation using DripCapybara's Spawner
+local function createA60()
+    getgenv().death = false
+
+    local Spawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Reviving-doors-hardcore/refs/heads/main/Modified%20spawner.lua"))()
+
+    local entity = Spawner.createEntity({
+        CustomName = "A-60",
+        Model = "12797548771",
+        Speed = 250,
+        DelayTime = 3,
+        HeightOffset = 0.5,
+        CanKill = false, -- Yo, to whoever is reading this script the damage is false cause a seperate script handles that
+        KillRange = 50,
+        BreakLights = false,
+        BackwardsMovement = false,
+        FlickerLights = {
+            false,
+            4
+        },
+        Cycles = {
+            true,
+            2,
+            3
+        },
+        CamShake = {
+            true,
+            {30, 30, 0.1, 1},
+            50
+        },
+        Jumpscare = {
+            false,
+            {}
+        },
+        CustomDialog = {
+            "You died to an entity designated as A-60",
+            "It can appear at any moment, a loud scream will announce its presence",
+            "When you hear it spawn you must stay out of its reach as soon as possible",
+            "It knows exactly where you are so hiding in different places will not work.."
+        }
+    })
+
+    local alive = true
+
+    entity.Debug.OnEntitySpawned = function()
+        local a60Model = workspace:WaitForChild("A-60", 5)
+        local rushNew = a60Model and a60Model:FindFirstChild("RushNew")
+        if not rushNew then return end
+
+        local killed = false
+        local function checkHit(character, range)
+            if killed or getgenv().death then return end
+
+            local hrp = character:FindFirstChild("HumanoidRootPart")
+            if not hrp then return end
+
+            local origin = rushNew.Position
+            local dir = (hrp.Position - origin).Unit
+            local hit = workspace:FindPartOnRay(Ray.new(origin, dir * range), rushNew)
+
+            if hit and hit:IsDescendantOf(character) then
+                killed = true
+
+                if workspace:FindFirstChild("SeekMovingNewClone") then
+                    return
+                end
+
+                for _, d in pairs(rushNew:GetDescendants()) do
+                    if d:IsA("Sound") then d:Destroy() end
+                end
+
+                task.spawn(playA60Jumpscare)
+                return true
+            end
+            return false
+        end
+
+        -- Hitbox / Hiding Loop
+        task.spawn(function()
+            while alive and not killed do
+                task.wait(0.2)
+                local char = LocalPlayer.Character
+                if char and not char:GetAttribute("Hiding") then
+                    checkHit(char, 50)
+                end
+            end
+        end)
+
+        -- Static Audio & IMAGEIDS Face Cycling Loop
+        task.spawn(function()
+            if rushNew:FindFirstChild("Static") then
+                rushNew.Static:Play()
+                rushNew.Static.Pitch = 1.6
+            end
+            while alive and rushNew and rushNew.Parent do
+                local ids = rushNew:FindFirstChild("IMAGEIDS")
+                if ids then
+                    local children = ids:GetChildren()
+                    if #children > 0 then
+                        local pick = children[math.random(1, #children)]
+                        local main = rushNew:FindFirstChild("Main")
+                        local face = main and main:FindFirstChild("Face")
+                        if face and pick:IsA("ImageLabel") then
+                            face.Texture = pick.Image
+                        end
+                    end
+                end
+                task.wait(Random.new():NextNumber(0, 0.07))
+            end
+        end)
+    end
+
+    entity.Debug.OnEntityDespawned = function()
+alive = false
+local despawnSound = Instance.new("Sound")
+despawnSound.SoundId = "rbxassetid://7757472223"
+despawnSound.Pitch = 0.1
+despawnSound.Volume = 10
+despawnSound.Parent = workspace
+despawnSound:Play()
+Debris:AddItem(despawnSound, 25)
+task.spawn(function()
+while despawnSound.Playing do
+task.wait(0.5)
+local hum = LocalPlayer.Character and LocalPlayer.Character:FindFirstChildWhichIsA("Humanoid")
+if hum and hum.Health == 0 then
+despawnSound:Destroy()
+end
+end
+end)
+local despawnTint = Instance.new("ColorCorrectionEffect", Lighting)
+despawnTint.Name = "Despawn"
+despawnTint.TintColor = Color3.fromRGB(255, 0, 4)
+despawnTint.Saturation = -0.7
+despawnTint.Contrast = 0.2
+TweenService:Create(despawnTint, TweenInfo.new(15), {
+TintColor = Color3.fromRGB(255, 255, 255),
+Saturation = 0,
+Contrast = 0,
+}):Play()
+Debris:AddItem(despawnTint, 40)
+TweenService:Create(despawnSound, TweenInfo.new(23), { Volume = 0 }):Play()
+local camShaker = require(ReplicatedStorage.CameraShaker).new(
+Enum.RenderPriority.Camera.Value,
+function(cf)
+Camera.CFrame = Camera.CFrame * cf
+end
+)
+camShaker:Start()
+camShaker:ShakeOnce(5, 45, 0.1, 20, 2, 20)
+-- Display custom achievement if player survived
+if getgenv().death ~= true and achievementOk and achievementGiver then
+task.spawn(function()
+achievementGiver({
+Title = "Out of many rebounds",
+Desc = "Might come back or not",
+Reason = "Encounter and survive A-60",
+Image = "rbxassetid://104901398523249"
+})
+end)
+end
+end
+entity.Debug.OnEntityStartMoving = function()
+print("[A60] Entity has started moving")
+end
+Spawner.runEntity(entity)
+end
+-- Run A-60
+createA60()
+
+-- END IT ONCE AND FOR ALL!
+end
+end
+end)
+
+---====== Attraction ======---
+task.spawn(function()
+while true do
+task.wait(110)
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+if _G.AttractionScriptRunning then 
+    warn("Attraction script is already running!")
+    return 
+end
+_G.AttractionScriptRunning = true
+
+if _G.hasAttractionBadge == nil then
+    _G.hasAttractionBadge = false
+end
+
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local HttpService = game:GetService("HttpService")
+local SoundService = game:GetService("SoundService")
+local player = Players.LocalPlayer
+local achievementGiver2 = loadstring(game:HttpGet("https://raw.githubusercontent.com/RegularVynixu/Utilities/main/Doors/Custom%20Achievements/Source.lua"))()
+local entityModel = true
+local latestRoomValue = game.ReplicatedStorage.GameData.LatestRoom.Value
+
+if game.Workspace:FindFirstChild("SeekMovingNewClone")
+or latestRoomValue == 50
+or latestRoomValue == 100
+or (latestRoomValue >= 90 and latestRoomValue <= 100) then
+    entityModel = false
+end
+
+local success, assets = pcall(function()
+    return game:GetObjects("rbxassetid://87299299596374")
+end)
+
+if not success or not assets or #assets == 0 or not assets[1] then
+    warn("Attraction asset failed to load or index was nil")
+    _G.AttractionScriptRunning = nil
+    return
+end
+
+local root = assets[1]
+local model = nil
+if root:IsA("Model") then
+    model = root
+else
+    for _, v in ipairs(root:GetDescendants()) do
+        if v:IsA("Model") then
+            model = v
+            break
+        end
+    end
+end
+
+if not model then
+    warn("No model found inside Attraction asset")
+    _G.AttractionScriptRunning = nil
+    return
+end
+
+model.Parent = workspace
+model.Name = "Attraction"
+
+local Attraction = workspace:WaitForChild("Attraction")
+local GITHUB_SOUND_URL = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/Video%20Project%204.mp3"
+
+task.spawn(function()
+    if writefile and getcustomasset then
+        local fileName = "AttractionSpawn_Global.mp3"
+        local soundSuccess, audioData = pcall(function() return game:HttpGet(GITHUB_SOUND_URL) end)
+        
+        if soundSuccess and audioData then
+            writefile(fileName, audioData)
+            
+            local sound = Instance.new("Sound")
+            sound.Name = "GlobalSpawnEffect"
+            local assetId = getcustomasset(fileName)
+            if not assetId:find("://") then
+                assetId = "file://" .. fileName
+            end
+            sound.SoundId = assetId
+            sound.Volume = 5
+            sound.Looped = false 
+            
+            sound.Parent = SoundService
+            sound:Play()
+            
+            sound.Ended:Connect(function()
+                sound:Destroy()
+            end)
+        else
+            warn("Failed to download sound data from GitHub URL.")
+        end
+    else
+        warn("Executor environment lacks writefile or getcustomasset functions.")
+    end
+end)
+
+local effects = Attraction:FindFirstChild("Effects")
+if effects then
+    local p2 = effects:FindFirstChild("PointLight2")
+    if p2 then p2:Destroy() end
+
+    local p1 = effects:FindFirstChild("PointLight")
+    if p1 then
+        p1.Range = 0
+        TweenService:Create(p1, TweenInfo.new(3), {Range = 20}):Play()
+    end
+end
+
+local part
+for _, v in ipairs(Attraction:GetDescendants()) do
+    if v:IsA("BasePart") then
+        part = v
+        break
+    end
+end
+
+if not part then
+    warn("Attraction has no BasePart")
+    _G.AttractionScriptRunning = nil
+    return
+end
+
+task.wait(1)
+local rooms = workspace:WaitForChild("CurrentRooms"):GetChildren()
+local lastRoom = rooms[#rooms - 1]
+
+if lastRoom and lastRoom:FindFirstChild("Parts") and lastRoom.Parts:FindFirstChild("Floor") then
+    part.CFrame = lastRoom.Parts.Floor.CFrame + Vector3.new(0, 6, 0)
+end
+
+local AttractionStatus = true
+
+task.spawn(function()
+    while AttractionStatus do
+        task.wait(0.3)
+        local char = player.Character
+        local hum = char and char:FindFirstChild("Humanoid")
+        local cam = workspace.CurrentCamera
+
+        if hum and cam and part and part.Parent then
+            local direction = (part.Position - cam.CFrame.Position).Unit
+            local look = cam.CFrame.LookVector
+            local dot = look:Dot(direction)
+
+            if dot < 0.5 then
+                hum:TakeDamage(5)
+            end
+
+            if hum.Health <= 0 then
+                firesignal(
+                    game.ReplicatedStorage.RemotesFolder.DeathHint.OnClientEvent,
+                    {
+                        "You died to who you call Attraction...",
+                        "It likes attention",
+                        "So try to look at it, or it will damage you",
+                        "Good luck"
+                    },
+                    "Blue"
+                )
+                
+                pcall(function()
+                    game:GetService("ReplicatedStorage").GameStats["Player_" .. player.Name].Total.DeathCause.Value = "Attraction"
+                end)
+            end
+        end
+    end
+end)
+
+game.ReplicatedStorage.GameData.LatestRoom.Changed:Connect(function()
+    AttractionStatus = false
+    
+    if not _G.hasAttractionBadge then
+        _G.hasAttractionBadge = true
+        if achievementGiver2 then
+            task.spawn(function()
+                achievementGiver2({
+                    Title = "Fatal Addiction",
+                    Desc = "It saw you first.",
+                    Reason = "Encounter Attraction",
+                    Image = "rbxassetid://140132127736774"
+                })
+            end)
+        end
+    end
+
+    if workspace:FindFirstChild("Attraction") then
+        workspace.Attraction:Destroy()
+    end
+    
+    _G.AttractionScriptRunning = nil
+end)
+end
+end)
+
+---====== Demon screech ======---
+task.spawn(function()
+while true do
+task.wait(math.random(25, 45))
+--- Load screech spawner
+local ScreechSpawner = loadstring(game:HttpGet("https://raw.githubusercontent.com/firerygames055/Random-stuff/refs/heads/main/Screech%20spawner.lua"))()
+
+--- Create screech
+local demonScreech = ScreechSpawner.createEntity({
+    Model = "https://github.com/firerygames055/Random-stuff/raw/refs/heads/main/plamens%20hardcore/Demon%20screech.rbxm", -- or raw .rbxm URL
+    Hurts = true,
+    Damage = 40,
+    WaitTime = 5,
+    DeathCause = "Nightmare Screech",
+    CustomDialog = {
+        "You died to Nightmare Screech...",
+        "It lurks in the shadows behind you.",
+        "Look around immediately when you hear its whisper!"
+    }
+})
+
+demonScreech.Debug.Spawned = function()
+    local rawUrl = "https://github.com/reboundplayz/Doors-Fixed-Modes/raw/refs/heads/main/0617.MP3"
+	local fileName = "Demonscreech warn.mp3"
+	local audioData = game:HttpGet(rawUrl)
+	writefile(fileName, audioData)
+	local sound = Instance.new("Sound")
+	sound.SoundId = getcustomasset(fileName)
+	sound.Volume = 3
+	sound.Parent = workspace
+	sound:Play()
+end
+
+demonScreech.Debug.Looked = function()
+    local screech = Instance.new("Sound")
+    screech.Parent = workspace
+    screech.Name = "Spawn"
+    screech.SoundId = "rbxassetid://107138620327446"
+    screech.Volume = 2
+    screech.PlaybackSpeed = 1
+    screech.Looped = false
+    screech:Play()
+end
+
+demonScreech.Debug.TimeOut = function()
+task.spawn(function()
+    local bite = Instance.new("Sound")
+    bite.Parent = workspace
+    bite.Name = "Spawn"
+    bite.SoundId = "rbxassetid://115721369332402"
+    bite.Volume = 2
+    bite.PlaybackSpeed = 1
+    bite.Looped = false
+    bite:Play()
+end)
+end
+
+demonScreech.Debug.Despawned = function()
+    print("Demon Screech despawned!")
+end
+
+--- Run screech
+ScreechSpawner.Run(demonScreech)
+end
+end)
+
+---====== Strip out all room lights at room 52 ======---
+task.spawn(function()
+	local lighting = game:GetService("Lighting")
+	local replicatedStorage = game:GetService("ReplicatedStorage")
+	local workspaceService = game:GetService("Workspace")
+
+	local latestRoomValue = replicatedStorage:WaitForChild("GameData"):WaitForChild("LatestRoom")
+	local darkDepthsActive = false
+
+	local function applyDarknessLighting()
+		lighting.FogColor = Color3.fromRGB(0, 0, 0)
+		lighting.FogStart = 10
+		lighting.FogEnd = 10000000
+	end
+
+	local function stripRoomLights(room)
+		if not room then return end
+		local assets = room:FindFirstChild("Assets")
+		if not assets then return end
+
+		for _, desc in pairs(assets:GetDescendants()) do
+			if desc.Name == "Chandelier" or desc.Name == "LightStand" then
+				desc:Destroy()
+			end
+		end
+	end
+
+	local function activateDarkness(roomNum)
+		if roomNum < 52 then return end
+		darkDepthsActive = true
+
+		applyDarknessLighting()
+		local room = workspaceService.CurrentRooms:FindFirstChild(tostring(roomNum))
+		stripRoomLights(room)
+	end
+
+	-- Connect to room changes and check current room immediately
+	latestRoomValue.Changed:Connect(activateDarkness)
+	activateDarkness(latestRoomValue.Value)
+end)
+---====== Start dreads attack loop ONLY after door 52 UwU ======---
+task.spawn(function()
+local ReSt = game:GetService("ReplicatedStorage")
+local gameData = ReSt:WaitForChild("GameData")
+local latestRoom = gameData:WaitForChild("LatestRoom")
+
+-- Wait until the player reaches Door 52 (or higher if executed late)
+while latestRoom.Value < 52 do
+    latestRoom.Changed:Wait()
+end
+
+print("[Nightmare Mode] Door 52 reached! Activating script...")
+
+while true do
+task.wait(185)
+--- Prevent dread from spawning at door 100
+local LatestRoom = game:GetService("ReplicatedStorage").GameData.LatestRoom
+if LatestRoom.Value ~= 100 then
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local Lighting = game:GetService("Lighting")
+local TweenService = game:GetService("TweenService")
+
+local cameraShaker = require(game.ReplicatedStorage.CameraShaker)
+local camera = workspace.CurrentCamera
+local ShouldICrashThisShit = true
+
+local camShake = cameraShaker.new(Enum.RenderPriority.Camera.Value, function(cf)
+    camera.CFrame = camera.CFrame * cf
+end)
+
+local function GetGitSound(GithubSnd,SoundName)
+    local url=GithubSnd
+    if not isfile(SoundName..".mp3") then
+        writefile(SoundName..".mp3", game:HttpGet(url))
+    end
+    local sound=Instance.new("Sound")
+    sound.SoundId=(getcustomasset or getsynasset)(SoundName..".mp3")
+    sound.Parent = workspace
+    return sound
+end
+
+local function IsVisible()
+    local Model = workspace.Dread:FindFirstChild("RushNew")
+    if not Model then return false end
+
+    local vec, found = workspace.CurrentCamera:WorldToViewportPoint(Model.Position)
+    local onscreen = found and vec.Z > 0
+    
+    if not onscreen then return false end
+    
+    local raycastParams = RaycastParams.new()
+    raycastParams.FilterDescendantsInstances = {Model}
+    raycastParams.FilterType = Enum.RaycastFilterType.Blacklist
+    
+    local rayOrigin = workspace.CurrentCamera.CFrame.Position
+    local rayDirection = (Model.Position - rayOrigin).Unit * (rayOrigin - Model.Position).Magnitude
+    local raycastResult = workspace:Raycast(rayOrigin, rayDirection, raycastParams)
+    if not raycastResult or raycastResult.Instance:IsDescendantOf(Players.LocalPlayer.Character) then
+        return true
+    end
+    
+    return false
+end
+local function hasModel(name)
+    for _, descendant in ipairs(workspace:GetDescendants()) do
+        if descendant.Name == name then
+            return true
+        end
+    end
+    return false
+end
+if not hasModel("SeekMovingNewClone") and not hasModel("FigureRig") and not hasModel("GrumbleRig") and not hasModel("TrueSeek") then
+    ReplicatedStorage.GameData.LatestRoom.Changed:Wait()
+    local LatestRoomValue = ReplicatedStorage.GameData.LatestRoom.Value
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local Workspace = game:GetService("Workspace")
+        
+    local Rooms = Workspace.CurrentRooms[LatestRoomValue]
+    local OGNodes = Rooms:FindFirstChild("PathfindNodes")
+
+    if OGNodes then
+        local NewNodes = OGNodes:Clone()
+        NewNodes.Parent = Rooms
+        NewNodes.Name = "Nodes"
+    end
+
+    local currentLoadedRoom = workspace.CurrentRooms[LatestRoomValue]
+    local success, eyes = pcall(function()
+        return game:GetObjects("rbxassetid://12797547314")[1]
+    end)
+
+    local nodes = currentLoadedRoom:FindFirstChild("Nodes") or currentLoadedRoom:FindFirstChild("PathfindNodes")
+    local numChildren = #nodes:GetChildren()
+    local num = math.floor(numChildren / 2)
+    local targetNode = num == 0 and currentLoadedRoom:FindFirstChild("Base") or nodes:GetChildren()[num]
+
+    eyes:PivotTo(targetNode.CFrame + Vector3.new(0, 3, 0))
+    eyes.Parent = workspace
+    camShake:Start()
+    camShake:ShakeOnce(2,10,1,1)
+
+    local Ambience_Dread = Instance.new("ColorCorrectionEffect")
+    Ambience_Dread.Name = "Ambience_Dread"
+    Ambience_Dread.Parent = Lighting
+
+    TweenService:Create(Ambience_Dread, TweenInfo.new(2), {
+        Brightness = 0.1,
+        Contrast = 0.2,
+        Saturation = -0.7
+    }):Play()
+
+    coroutine.wrap(function()
+        local Dread = workspace:FindFirstChild("Dread")
+        if not Dread then return end
+        
+        while true do
+            if IsVisible() then
+                Ambience_Dread.Enabled = false
+                local maingame = require(game.Players.LocalPlayer.PlayerGui.MainUI.Initiator.Main_Game)
+                maingame.stopcam = true
+                
+                local cam = workspace.CurrentCamera
+                local ccf = cam.CFrame
+                local player = Players.LocalPlayer
+                local character = player and player.Character
+                local humanoidRootPart = character and character:FindFirstChild("HumanoidRootPart")
+                
+                if humanoidRootPart then
+                    local tweencam = TweenService:Create(cam, TweenInfo.new(0.2, Enum.EasingStyle.Sine, Enum.EasingDirection.In), {
+                        CFrame = CFrame.lookAt(ccf.p, humanoidRootPart.Position)
+                    })
+                    tweencam:Play()
+                    wait(0.15)
+                    local c = GetGitSound("https://github.com/XAtomMaster339871/dkrsoilcfrkjghfhgrthngnrtuyghrtuhngur/blob/main/death.mp3?raw=true","i work at burging king")
+                    c:Play()
+                    tweencam:Pause()
+                    
+                    for _,v in pairs(workspace:GetDescendants()) do
+                        if v.ClassName == "ParticleEmitter" then
+                            v.TimeScale = 0
+                        end
+                    end
+                    
+                    wait(2)
+                    Lighting.MainColorCorrection.Brightness = -1
+                    Lighting.MainColorCorrection.Contrast = -4
+                    Lighting.MainColorCorrection.Saturation = -1
+                    
+                    for _,v in pairs(Dread:GetDescendants()) do
+                        if v.Name == "PointLight" then
+                            v:Destroy()
+                        end
+                    end
+
+                    camShake:Start()
+                    camShake:ShakeOnce(10,100,0.1,1)
+                    wait(1)
+                    
+                    maingame.stopcam = false
+                    maingame.freemouse = false
+                    wait(0.4)
+                    if ShouldICrashThisShit == false then
+                    loadstring(game:HttpGet(("https://raw.githubusercontent.com/ala22221/Entities/refs/heads/main/CrashingSexx.lua"),true))()
+                        else
+                            loadstring(game:HttpGet(("https://raw.githubusercontent.com/ala22221/Entities/refs/heads/main/HotSex.lua"),true))()
+                        end
+                    local player = Players.LocalPlayer
+                    ReplicatedStorage.GameStats["Player_"..player.Name].Total.DeathCause.Value = "Dread"
+                    firesignal(game.ReplicatedStorage.RemotesFolder.DeathHint.OnClientEvent, {
+                        "You died to Dread...",
+                        "Its presence is summoned when the clock hits 12...",
+                        "Do not observe it! You may lose your sanity!"
+                        },
+                        "Blue")
+                    break
+                end
+            end
+            task.wait(0.5)
+        end
+    end)()
+
+    coroutine.wrap(function()
+        game:GetService("ReplicatedStorage").GameData.LatestRoom.Changed:Wait()
+        task.wait()
+        game:GetService("ReplicatedStorage").GameData.LatestRoom.Changed:Wait()
+        task.wait()
+        game:GetService("ReplicatedStorage").GameData.LatestRoom.Changed:Wait()
+        
+        local Dread = workspace:FindFirstChild("Dread")
+        if Dread then
+            Dread:Destroy()
+            Ambience_Dread:Destroy()
+        end
+    end)()
+end
+end
+end
+end)
