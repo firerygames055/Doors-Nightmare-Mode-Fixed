@@ -1,4 +1,3 @@
----====== DOORS-Themed Sprint System ======---
 task.spawn(function()
     local Players = game:GetService("Players")
     local UserInputService = game:GetService("UserInputService")
