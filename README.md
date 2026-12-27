@@ -1,0 +1,1 @@
+Hi, most of y'all might not know nightmare mode but it was a mode made by someone called Kodbol. He recently deleted it so I'm fixing it (I mean remaking it). Currently I am done with the whole mode. Also credits to Kodbol the OG creator of nightmare mode and Asif which helped Kodbol made the mode. I also give credits to reboundplayz
